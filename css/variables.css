@@ -1,0 +1,72 @@
+/* =========================================================
+   Horta na Rede — Tokens de design
+   Paleta da especificação §6.2 + tons derivados para contraste
+   Verificações de contraste: WCAG AA (4.5:1) — ver
+   docs/02-identidade-visual.md
+   ========================================================= */
+
+:root {
+  /* ---------- Cores ---------- */
+  --verde-900: #285943;   /* verde folha escuro — títulos, nav, botões (8.0:1 c/ branco) */
+  --verde-700: #4A7554;   /* derivado — texto e links sobre fundos claros (5.0:1) */
+  --verde-600: #5F8D68;   /* verde médio — ícones, detalhes, apoio */
+  --verde-50:  #EEF3EA;   /* fundo alternativo (verde muito claro) */
+  --creme:     #FAF9F4;   /* fundo principal (branco quente) */
+  --amarelo:   #E8C66A;   /* destaque pequeno — selos, detalhes, foco em fundo escuro */
+  --texto:     #26332B;   /* texto principal (grafite esverdeado) */
+  --texto-sec: #66736A;   /* texto secundário (4.7:1 sobre creme) */
+  --borda:     #E2E8DF;   /* bordas e divisórias */
+  --branco:    #FFFFFF;   /* cards */
+  --verde-950: #1E4533;   /* derivado — hover do verde escuro */
+
+  /* ---------- Tipografia ---------- */
+  --fonte-titulo: "Fraunces", Georgia, "Times New Roman", serif;
+  --fonte-texto: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Escala fluida (mobile → desktop) */
+  --texto-display: clamp(2.5rem, 1.6rem + 3.6vw, 4rem);        /* 40 → 64px  */
+  --texto-pagina:  clamp(2rem, 1.4rem + 2.2vw, 3rem);          /* 32 → 48px  */
+  --texto-titulo:  clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);     /* 28 → 40px  */
+  --texto-sub:     clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);     /* 20 → 24px  */
+  --texto-corpo:   clamp(1.0625rem, 1rem + 0.25vw, 1.125rem);  /* 17 → 18px  */
+  --texto-peq:     0.9375rem;                                   /* 15px legendas */
+
+  --peso-normal: 400;
+  --peso-medio: 500;
+  --peso-semi: 600;
+  --peso-bold: 700;
+
+  --entrelinha: 1.65;
+
+  /* ---------- Espaçamento ---------- */
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 4rem;
+  --secao: clamp(4rem, 3rem + 4vw, 7.5rem);  /* ritmo de seção: 64 → 120px */
+
+  --container: 1160px;
+  --medida: 68ch;        /* medida de leitura do corpo de texto */
+
+  /* ---------- Raios ---------- */
+  --raio-peq: 0.5rem;
+  --raio: 1rem;
+  --raio-grande: 1.5rem;
+  --raio-pill: 999px;
+
+  /* ---------- Sombras (máx. 4 níveis) ---------- */
+  --sombra-1: 0 1px 2px rgba(38, 51, 43, 0.06);
+  --sombra-2: 0 8px 24px rgba(38, 51, 43, 0.09);
+  --sombra-3: 0 24px 48px rgba(38, 51, 43, 0.13);
+
+  /* ---------- Movimento ---------- */
+  --trans: 180ms ease;
+
+  /* ---------- Camadas ---------- */
+  --z-cabecalho: 100;
+  --z-menu: 90;
+}
