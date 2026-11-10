@@ -16,7 +16,7 @@ Cores da especificação §6.2, com dois tons derivados para garantir contraste:
 
 | Token | Hex | Uso | Contraste verificado |
 |---|---|---|---|
-| `--verde-900` | `#285943` | Títulos de destaque, navegação ativa, botões primários, faixa escura | 8.0:1 com branco (AA) |
+| `--verde-900` | `#285943` | Títulos de destaque, **fundo do cabeçalho e do menu móvel**, navegação ativa, botões primários, faixa escura | 8.0:1 com branco; ~7:1 com creme (AA) |
 | `--verde-700` | `#4A7554` | **Derivado** — texto de links e rótulos sobre fundos claros | 5.0:1 sobre creme (AA) |
 | `--verde-600` | `#5F8D68` | Ícones, bordas de hover, detalhes (não usado em corpo de texto) | 3.4:1 — apenas elementos não textuais |
 | `--verde-50` | `#EEF3EA` | Fundo alternativo de seções | — |
@@ -81,8 +81,8 @@ experimentar: DM Serif Display (mais editorial/formal) e Lora (mais clássica).
 
 | Componente | Arquivo | Observações |
 |---|---|---|
-| Cabeçalho fixo | `.cabecalho` | Sombra sutil ao rolar; estado ativo com peso + sublinhado amarelo + `aria-current` |
-| Menu responsivo | `.menu` + `js/main.js` | Botão com `aria-expanded`; fecha com Esc, clique fora ou seleção; **funciona sem JS** (lista visível) |
+| Cabeçalho fixo | `.cabecalho` | **Fundo verde-900 (`#285943`)**, alinhado ao §6.2 (“usar o verde escuro em títulos, navegação e botões principais”); marca e links em creme; estado ativo com peso + sublinhado/fundo claro + marcador amarelo + `aria-current`; sombra escura sutil ao rolar |
+| Menu responsivo | `.menu` + `js/main.js` | Botão com borda creme/âmbar e `aria-expanded`; painel móvel **no mesmo verde escuro**; fecha com Esc, clique fora ou seleção; **funciona sem JS** (lista visível) |
 | Botões | `.btn--primario / --secundario / --amarelo` | Pill, estados hover/foco visíveis |
 | Hero | `.hero` | Duas colunas + chapa decorativa deslocada atrás da ilustração |
 | Card de guia | `.card` | Ícone em quadradinho, link com seta animada; **card inteiro clicável** (link estendido) |
@@ -117,6 +117,11 @@ experimentar: DM Serif Display (mais editorial/formal) e Lora (mais clássica).
    celular).
 10. **Aviso visual recorrente** (borda amarela) para sinalizar conteúdo não
     confirmado — reforça a regra editorial da especificação.
+11. **Cabeçalho em verde escuro** (sugestão durante a revisão): ganha
+    destaque sobre as seções claras, ancora a marca no topo e cumpre o §6.2
+    da especificação. Contraste verificado: texto creme sobre `#285943`
+    (~7:1) e links/foco em âmbar; o símbolo da marca foi invertido
+    (quadrado creme + folha verde) para permanecer legível.
 
 ## 7. Acessibilidade aplicada (§6.7)
 

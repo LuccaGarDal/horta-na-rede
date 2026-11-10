@@ -109,8 +109,8 @@ button {
   left: var(--esp-4);
   z-index: 200;
   padding: 0.75rem 1.25rem;
-  background: var(--verde-900);
-  color: var(--branco);
+  background: var(--amarelo);
+  color: var(--texto);
   font-weight: var(--peso-semi);
   text-decoration: none;
   border-radius: 0 0 var(--raio-peq) var(--raio-peq);
@@ -118,7 +118,7 @@ button {
 
 .pular-conteudo:focus {
   top: 0;
-  color: var(--branco);
+  color: var(--texto);
 }
 
 /* Rótulo de seção (sobretítulo) */
@@ -136,13 +136,13 @@ button {
   position: sticky;
   top: 0;
   z-index: var(--z-cabecalho);
-  background-color: var(--creme);
-  border-bottom: 1px solid var(--borda);
+  background-color: var(--verde-900);
+  border-bottom: 1px solid var(--verde-950);
   transition: box-shadow var(--trans);
 }
 
 .cabecalho.rolado {
-  box-shadow: var(--sombra-2);
+  box-shadow: 0 10px 28px rgba(20, 44, 33, 0.28);
 }
 
 .cabecalho__interno {
@@ -158,7 +158,11 @@ button {
   align-items: center;
   gap: 0.625rem;
   text-decoration: none;
-  color: var(--texto);
+  color: var(--creme);
+}
+
+.marca:hover .marca__nome {
+  color: var(--amarelo);
 }
 
 .marca__simbolo {
@@ -180,17 +184,18 @@ button {
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem 0.875rem;
-  border: 1.5px solid var(--borda);
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
   border-radius: var(--raio-pill);
-  background: var(--branco);
+  background: transparent;
   font-size: var(--texto-peq);
   font-weight: var(--peso-semi);
-  color: var(--texto);
+  color: var(--creme);
   transition: border-color var(--trans), background-color var(--trans);
 }
 
 .menu-botao:hover {
-  border-color: var(--verde-600);
+  border-color: var(--amarelo);
+  background: rgba(255, 255, 255, 0.1);
 }
 
 .menu-botao__icone {
@@ -230,20 +235,20 @@ button {
   border-radius: var(--raio-peq);
   font-size: 1rem;
   font-weight: var(--peso-medio);
-  color: var(--texto);
+  color: var(--creme);
   text-decoration: none;
   transition: background-color var(--trans), color var(--trans);
 }
 
 .menu__link:hover {
-  background: var(--verde-50);
-  color: var(--verde-900);
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--branco);
 }
 
 .menu__link[aria-current="page"] {
   font-weight: var(--peso-semi);
-  color: var(--verde-900);
-  background: var(--verde-50);
+  color: var(--branco);
+  background: rgba(255, 255, 255, 0.14);
   box-shadow: inset 0 -2px 0 var(--amarelo);
 }
 
@@ -898,9 +903,9 @@ button {
     right: 0;
     z-index: var(--z-menu);
     display: none;
-    background: var(--creme);
-    border-bottom: 1px solid var(--borda);
-    box-shadow: var(--sombra-2);
+    background: var(--verde-900);
+    border-bottom: 1px solid var(--verde-950);
+    box-shadow: 0 16px 32px rgba(20, 44, 33, 0.3);
   }
 
   html.js .menu.aberto {
@@ -933,6 +938,7 @@ button {
   border-radius: 2px;
 }
 
+.cabecalho :focus-visible,
 .chamada :focus-visible,
 .btn--primario:focus-visible {
   outline-color: var(--amarelo);
