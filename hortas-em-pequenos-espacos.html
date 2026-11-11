@@ -55,8 +55,15 @@
 
   <main id="conteudo" tabindex="-1">
 
+    <!-- ================= Capa ================= -->
     <section class="pagina-capa">
       <div class="container">
+        <nav class="trilha" aria-label="Trilha de navegação">
+          <ol class="trilha__lista">
+            <li class="trilha__item"><a href="index.html">Início</a></li>
+            <li class="trilha__item"><span aria-current="page">Hortas em pequenos espaços</span></li>
+          </ol>
+        </nav>
         <p class="rotulo">Guia 1</p>
         <h1 class="pagina-capa__titulo">Hortas em pequenos espaços</h1>
         <p class="pagina-capa__resumo">Veja como avaliar luz, ventilação e espaço, quais formatos
@@ -64,42 +71,418 @@
       </div>
     </section>
 
+    <!-- ================= Aviso e sumário ================= -->
     <section class="secao" aria-labelledby="titulo-conteudo">
       <div class="container">
         <div class="aviso">
-          <h2 class="aviso__titulo" id="titulo-conteudo">Conteúdo em revisão</h2>
-          <p class="aviso__texto">Este guia está sendo estruturado. As orientações abaixo são
-            parte do planejamento do projeto e serão conferidas em fontes técnicas — como a
-            Embrapa e órgãos de extensão — antes da publicação final.</p>
+          <h2 class="aviso__titulo" id="titulo-conteudo">Conteúdo em revisão editorial</h2>
+          <p class="aviso__texto">As orientações desta página foram redigidas com base nas fontes
+            técnicas listadas ao final (consulta em 11/11/2026) e seguem em revisão antes da
+            publicação final. As necessidades das plantas variam com clima, estação, recipiente e
+            ambiente — observe a sua planta antes de seguir qualquer regra fixa.</p>
+        </div>
+
+        <nav class="indice" aria-labelledby="titulo-indice">
+          <h2 class="indice__titulo" id="titulo-indice">Nesta página</h2>
+          <ol class="indice__lista">
+            <li class="indice__item"><a class="indice__link" href="#avaliar">Avaliar o espaço</a></li>
+            <li class="indice__item"><a class="indice__link" href="#locais">Onde plantar</a></li>
+            <li class="indice__item"><a class="indice__link" href="#formatos">Formatos de cultivo</a></li>
+            <li class="indice__item"><a class="indice__link" href="#passos">Guia rápido em 5 passos</a></li>
+            <li class="indice__item"><a class="indice__link" href="#seguranca">Cuidados de segurança</a></li>
+            <li class="indice__item"><a class="indice__link" href="#checklist">Checklist da primeira horta</a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= 1. Avaliar o espaço ================= -->
+    <section class="secao secao--continua" id="avaliar" aria-labelledby="titulo-avaliar">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Primeiro passo</p>
+          <h2 class="secao__titulo" id="titulo-avaliar">Avalie o espaço antes de escolher a planta</h2>
+          <p class="secao__resumo">Antes de comprar vaso ou semente, observe o seu espaço por dois
+            ou três dias. Luz, ar e apoio são o que decide o que vai dar certo ali.</p>
+        </div>
+
+        <div class="grade grade--3">
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.2 5.2l1.8 1.8M17 17l1.8 1.8M18.8 5.2 17 7M7 17l-1.8 1.8"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">Luz</h3>
+            <p class="dica__texto">Escolha um lugar que receba sol em pelo menos um período do dia —
+              cerca de 4 a 5 horas — e que seja bem iluminado. É o que permite às plantas fazer a
+              fotossíntese e completar o ciclo (Embrapa).</p>
+          </article>
+
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M3 8.5h11a3 3 0 1 0-3-3"/>
+                <path d="M3 13h14a3 3 0 1 1-3 3"/>
+                <path d="M3 17.5h7"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">Ventilação</h3>
+            <p class="dica__texto">Ambientes arejados ajudam a evitar excesso de umidade nas folhas.
+              Varandas, janelas e corredores externos costumam ser bem ventilados; evite cantos
+              fechados, sem circulação de ar.</p>
+          </article>
+
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 20V9.5L12 4l8 5.5V20"/>
+                <path d="M9 20v-6h6v6"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">Espaço e apoio</h3>
+            <p class="dica__texto">Meça o espaço disponível e confira se a prateleira, o parapeito
+              ou o piso suporta o peso do vaso <strong>molhado</strong> — a terra úmida pesa bem
+              mais que a seca.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. Onde plantar ================= -->
+    <section class="secao secao--verde" id="locais" aria-labelledby="titulo-locais">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Lugares possíveis</p>
+          <h2 class="secao__titulo" id="titulo-locais">Onde plantar</h2>
+          <p class="secao__resumo">A Embrapa lista como espaços possíveis para horta os corredores
+            externos, sacadas, beirais, varandas, janelas, terraços, garagens e fundos de quintal.
+            Veja o que observar em cada um.</p>
+        </div>
+
+        <div class="grade grade--3">
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="3.5" y="4.5" width="17" height="15" rx="2"/>
+                <path d="M12 4.5v15M3.5 12h17"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Janela bem iluminada</h3>
+            <p class="card__texto">Boa opção para temperos e folhosas, desde que a janela receba luz
+              direta por parte do dia. Use jardineira estável e evite deixar o vaso na borda.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M3.5 20.5V6.5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14"/>
+                <path d="M15.5 10.5h3a2 2 0 0 1 2 2v8"/>
+                <path d="M2.5 20.5h19"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Varanda e sacada</h3>
+            <p class="card__texto">Costumam ter luz e ventilação. Confira a carga permitida no piso,
+              fixe estruturas altas e mantenha vasos afastados da borda, sobretudo onde há crianças
+              ou animais.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="4" y="3.5" width="16" height="17" rx="2"/>
+                <path d="M8 8h8M8 12h8M8 16h4"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Parapeito</h3>
+            <p class="card__texto">Área externa com boa insolação. Use recipientes estáveis, com
+              peso distribuído, e prefira modelos que não arrisquem queda. Vale conferir se a
+              edificação permite uso do espaço.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M6 3.5h12v17H6z"/>
+                <path d="M6 9h12M9.5 3.5v5.5"/>
+                <path d="M10 14h4"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Área de serviço</h3>
+            <p class="card__texto">Geralmente ventilada e próxima da água, o que facilita a rega.
+              Garanta que os recipientes não bloqueiem o caminho, a pia ou a passagem de pessoas.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/>
+                <path d="M7 6.5v-2h4v2"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Prateleiras e estantes</h3>
+            <p class="card__texto">Permitem aproveitar altura em corredores e áreas internas com
+              boa iluminação. Fixe a estrutura na parede, use bandejas de apoio e confira o peso
+              suportado antes de encher os vasos.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 19.5h16"/>
+                <path d="M6.5 19.5V9l5.5-4 5.5 4v10.5"/>
+                <path d="M10 19.5v-5h4v5"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Corredor externo e fundo de quintal</h3>
+            <p class="card__texto">Áreas com passagem e boa luz também servem. Organize os vasos
+              em fileiras ou suportes para não estreitar o caminho e facilitar a rega.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. Formatos de cultivo ================= -->
+    <section class="secao" id="formatos" aria-labelledby="titulo-formatos">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Recipientes e suportes</p>
+          <h2 class="secao__titulo" id="titulo-formatos">Formatos de cultivo</h2>
+          <p class="secao__resumo">O formato certo é o que cabe no seu espaço, é estável e permite
+            drenagem. Em hortas pequenas, o espaçamento pode ser de cerca de 70% do convencional
+            (Embrapa).</p>
+        </div>
+
+        <div class="grade grade--2">
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M5 8.5h14l-1.6 10a2 2 0 0 1-2 1.7H8.6a2 2 0 0 1-2-1.7z"/>
+                <path d="M4.5 8.5h15"/>
+                <path d="M9 5.5c1.5-1 4.5-1 6 0"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Vasos individuais</h3>
+            <p class="card__texto">A opção mais simples para começar: um vaso por planta, com furos
+              de drenagem no fundo. Facilita mudar a planta de lugar conforme a luz muda ao longo
+              do ano.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="3" y="9" width="18" height="8" rx="1.5"/>
+                <path d="M7 9V7.5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2V9"/>
+                <path d="M12 9V5"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Jardineiras</h3>
+            <p class="card__texto">Recipientes compridos que comportam várias plantas lado a lado,
+              ideais para folhosas e temperos. Prefira modelos com boa profundidade e furos
+              distribuídos pelo fundo.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="4" y="3.5" width="16" height="6" rx="1.5"/>
+                <rect x="4" y="14.5" width="16" height="6" rx="1.5"/>
+                <path d="M12 9.5v5"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Hortas verticais</h3>
+            <p class="card__texto">Aproveitam paredes e grades, mas exigem estrutura bem fixada e
+              atenção redobrada à rega: o substrato seca mais rápido e a água escorre para os
+              níveis de baixo.</p>
+          </article>
+
+          <article class="card">
+            <span class="card__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M12 3.5c3 4 5 6.6 5 9.2a5 5 0 0 1-10 0c0-2.6 2-5.2 5-9.2z"/>
+                <path d="M9.5 13.5a2.5 2.5 0 0 0 2.5 2.5"/>
+              </svg>
+            </span>
+            <h3 class="card__titulo">Recipientes reaproveitados</h3>
+            <p class="card__texto">Baldes, garrafas PET cortadas, latas, canos de PVC e vasilhames
+              podem virar mini-canteiros, desde que estejam <strong>limpos, resistentes e com furos
+              de drenagem</strong>, preparados antes do plantio (Embrapa).</p>
+          </article>
+        </div>
+
+        <div class="aviso aviso--cheio">
+          <h3 class="aviso__titulo">O que nunca pode faltar no recipiente</h3>
+          <p class="aviso__texto">Furos no fundo, substrato que não compacte e um prato que seja
+              esvaziado depois da rega. Água parada no fundo do vaso é a causa mais comum de
+              apodrecimento de raízes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. Guia rápido ================= -->
+    <section class="secao secao--verde" id="passos" aria-labelledby="titulo-passos">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Comece agora</p>
+          <h2 class="secao__titulo" id="titulo-passos">Guia rápido em 5 passos</h2>
+          <p class="secao__resumo">Do zero ao primeiro plantio, sem ferramentas especiais.</p>
         </div>
 
         <div class="bloco">
-          <h3 class="bloco__titulo">Guia rápido para começar</h3>
           <ol class="passos">
             <li class="passos__item">
               <span class="passos__numero" aria-hidden="true"></span>
               <div class="passos__texto">Escolher um local com iluminação compatível com a
-                planta.</div>
+                planta — observe onde o sol bate ao longo do dia.</div>
             </li>
             <li class="passos__item">
               <span class="passos__numero" aria-hidden="true"></span>
-              <div class="passos__texto">Selecionar recipientes com furos de drenagem.</div>
+              <div class="passos__texto">Selecionar recipientes com furos de drenagem e preparar
+                todos os materiais antes de começar o plantio.</div>
             </li>
             <li class="passos__item">
               <span class="passos__numero" aria-hidden="true"></span>
-              <div class="passos__texto">Utilizar substrato apropriado.</div>
+              <div class="passos__texto">Utilizar substrato apropriado, leve e arejado, sem
+                compactar demais ao redor das raízes.</div>
             </li>
             <li class="passos__item">
               <span class="passos__numero" aria-hidden="true"></span>
-              <div class="passos__texto">Escolher espécies adequadas ao espaço e à rotina.</div>
+              <div class="passos__texto">Escolher espécies adequadas ao espaço e à sua rotina —
+                comece com duas ou três plantas e amplie depois.</div>
             </li>
             <li class="passos__item">
               <span class="passos__numero" aria-hidden="true"></span>
-              <div class="passos__texto">Regar conforme a necessidade, evitando
-                encharcamento.</div>
+              <div class="passos__texto">Regar conforme a necessidade, verificando a umidade do
+                substrato e evitando o encharcamento.</div>
             </li>
           </ol>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. Segurança ================= -->
+    <section class="secao" id="seguranca" aria-labelledby="titulo-seguranca">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Antes de montar</p>
+          <h2 class="secao__titulo" id="titulo-seguranca">Cuidados de segurança</h2>
+          <p class="secao__resumo">Uma horta doméstica é leve e simples, mas envolve estruturas,
+            água e altura. Confira estes pontos antes de instalar.</p>
+        </div>
+
+        <ul class="checklist">
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Fixe estruturas e prateleiras</strong> — confira
+              o peso suportado com os vasos cheios e molhados, e amarre suportes altos à parede.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Use recipientes de origem conhecida</strong> —
+              evite baldes e latas que guardaram produtos químicos, verniz ou combustível, mesmo
+              depois de lavados.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Não bloqueie passagens</strong> — vasos e
+              bandejas devem manter livres portas, corredores, escadas e saídas de emergência.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Afasta-se da borda</strong> — em varandas,
+              sacadas e parapeitos, mantenha os recipientes afastados da altura e evite deixar
+              pratos com água acumulada.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Praga se resolve na mão</strong> — em horta
+              doméstica, retire lagartas e caracóis manualmente; não é necessário usar veneno
+              (Embrapa).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 6. Checklist ================= -->
+    <section class="secao secao--verde" id="checklist" aria-labelledby="titulo-checklist">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Para imprimir ou consultar no celular</p>
+          <h2 class="secao__titulo" id="titulo-checklist">Checklist da minha primeira horta</h2>
+          <p class="secao__resumo">Marque cada item quando estiver pronto. Se algum ficar em
+            dúvida, volte ao <a href="#avaliar">início desta página</a> ou siga para o
+            <a href="guia-de-plantas.html">guia de plantas</a>.</p>
+        </div>
+
+        <ul class="checklist">
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto">Observei onde o sol bate no meu espaço durante o dia.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto">Escolhi um recipiente com <strong>furos de drenagem</strong>
+              e apoio estável.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto">Tenho substrato leve e arejado, preparado antes do
+              plantio.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto">Escolhi <strong>duas ou três plantas</strong> adequadas
+              ao espaço e à minha rotina.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto">Sei como verificar a umidade do substrato antes de
+              regar.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto">Confirmei que a estrutura suporta o peso com os vasos
+              molhados e que as passagens estão livres.</span>
+          </li>
+        </ul>
+
+        <!-- Fontes -->
+        <div class="fontes" id="fontes">
+          <h2 class="fontes__titulo">Fontes desta página</h2>
+          <ul class="fontes__lista">
+            <li>Embrapa Hortaliças. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/927690/1/HORTA-EM-PEQUENOS-ESPACOS-4-IMP-2017.pdf"><em>Horta em pequenos espaços</em></a> (livro). Acesso em 11/11/2026.</li>
+            <li>Embrapa Hortaliças. <a href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/750396/horta-em-pequenos-espacos"><em>Horta em pequenos espaços</em></a> (folder). Acesso em 11/11/2026.</li>
+            <li>Embrapa. <a href="https://www.embrapa.br/contando-ciencia/cultivos/-/asset_publisher/SQBdWkKUgS0N/content/horta-domestica/1355746"><em>Horta doméstica</em></a> (portal Contando Ciência). Acesso em 11/11/2026.</li>
+          </ul>
+        </div>
+
+        <!-- Navegação entre guias -->
+        <nav class="guia-nav" aria-label="Navegar entre os guias">
+          <a class="guia-nav__card" href="index.html">
+            <span class="guia-nav__sentido">← Início</span>
+            <span class="guia-nav__titulo">Voltar para a página inicial</span>
+            <span class="guia-nav__resumo">Visão geral do projeto e dos três guias.</span>
+          </a>
+          <a class="guia-nav__card guia-nav__card--proximo" href="guia-de-plantas.html">
+            <span class="guia-nav__sentido">Próximo guia →</span>
+            <span class="guia-nav__titulo">Guia de plantas</span>
+            <span class="guia-nav__resumo">Escolher as primeiras espécies para o seu espaço.</span>
+          </a>
+        </nav>
       </div>
     </section>
 
@@ -137,8 +520,16 @@
           <h2 class="rodape__titulo">Referências</h2>
           <ul class="rodape__lista">
             <li>
-              <a class="rodape__link" href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/750396/horta-em-pequenos-espacos">
-                Embrapa Hortaliças — Hortas em pequenos espaços&nbsp;↗</a>
+              <a class="rodape__link" href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/927690/horta-em-pequenos-espacos">
+                Embrapa — Horta em pequenos espaços&nbsp;↗</a>
+            </li>
+            <li>
+              <a class="rodape__link" href="https://www.infoteca.cnptia.embrapa.br/bitstream/doc/981610/1/DOC13004.pdf">
+                Embrapa — Plantas condimentares&nbsp;↗</a>
+            </li>
+            <li>
+              <a class="rodape__link" href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1022380/1/Compostagemcaseiradelixoorganicodomestico.pdf">
+                Embrapa — Compostagem caseira&nbsp;↗</a>
             </li>
             <li>
               <a class="rodape__link" href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
@@ -147,10 +538,6 @@
             <li>
               <a class="rodape__link" href="https://brasil.un.org/pt-br/sdgs/12">
                 ONU Brasil — ODS 12&nbsp;↗</a>
-            </li>
-            <li>
-              <a class="rodape__link" href="https://www.ipea.gov.br/ods/ods12.html">
-                Ipea — ODS 12 e metas&nbsp;↗</a>
             </li>
           </ul>
         </div>
@@ -162,7 +549,7 @@
               projeto.</span></li>
             <li><span class="rodape__link">Conteúdo educativo gratuito, sem coleta de dados
               pessoais.</span></li>
-            <li><span class="rodape__link">Fontes técnicas consultadas em 10/11/2026.</span></li>
+            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026.</span></li>
           </ul>
         </div>
       </div>

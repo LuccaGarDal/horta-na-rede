@@ -57,6 +57,10 @@ p {
   text-wrap: pretty;
 }
 
+dd {
+  margin: 0;
+}
+
 a {
   color: var(--verde-700);
   text-underline-offset: 0.2em;
@@ -100,6 +104,11 @@ button {
   clip: rect(0 0 0 0);
   white-space: nowrap;
   border: 0;
+}
+
+/* Espaço superior entre blocos de conteúdo */
+.esp-topo {
+  margin-top: var(--esp-7);
 }
 
 /* Link para pular o conteúdo (primeira tab do teclado) */
@@ -840,6 +849,436 @@ button {
   margin-top: var(--esp-7);
 }
 
+/* ---------- 12b. Navegação interna (Sessão 3) ---------- */
+
+/* Utilitários de página interna */
+.secao--continua {
+  padding-top: 0;
+}
+
+.trilha + .rotulo {
+  margin-top: var(--esp-5);
+}
+
+.aviso + .indice,
+.indice + .bloco,
+.indice + .secao__cabecalho {
+  margin-top: var(--esp-7);
+}
+
+.aviso--cheio {
+  max-width: none;
+  margin-top: var(--esp-7);
+}
+
+/* Trilha de navegação (breadcrumb) na capa da página */
+.trilha {
+  font-size: var(--texto-peq);
+  color: var(--texto);
+}
+
+.trilha__lista {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.trilha__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.trilha__item + .trilha__item::before {
+  content: "/";
+  color: var(--verde-600);
+}
+
+.trilha a {
+  color: var(--verde-700);
+  text-decoration: none;
+}
+
+.trilha a:hover {
+  text-decoration: underline;
+}
+
+.trilha [aria-current="page"] {
+  color: var(--texto);
+  font-weight: var(--peso-medio);
+}
+
+/* Sumário da página (âncoras) */
+.indice {
+  padding: var(--esp-5) var(--esp-6);
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  max-width: 54rem;
+}
+
+.indice__titulo {
+  font-size: var(--texto-sub);
+}
+
+.indice__lista {
+  display: grid;
+  gap: var(--esp-1) var(--esp-6);
+  margin-top: var(--esp-4);
+  counter-reset: indice;
+}
+
+.indice__item {
+  counter-increment: indice;
+}
+
+.indice__link {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding-block: 0.4rem;
+  color: var(--verde-700);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+}
+
+.indice__link::before {
+  content: counter(indice, decimal-leading-zero);
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-semi);
+  color: var(--verde-600);
+}
+
+.indice__link:hover {
+  color: var(--verde-900);
+  text-decoration: underline;
+}
+
+/* Navegação entre guias (anterior / próximo) */
+.guia-nav {
+  display: grid;
+  gap: var(--esp-4);
+  margin-top: var(--esp-7);
+}
+
+.guia-nav__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: var(--esp-5);
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  text-decoration: none;
+  color: var(--texto);
+  transition: transform var(--trans), box-shadow var(--trans),
+    border-color var(--trans);
+}
+
+.guia-nav__card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-2);
+  border-color: var(--verde-600);
+  color: var(--texto);
+}
+
+.guia-nav__sentido {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--texto-peq);
+  font-weight: var(--peso-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--verde-700);
+}
+
+.guia-nav__titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.25rem;
+  font-weight: var(--peso-semi);
+  color: var(--texto);
+}
+
+.guia-nav__resumo {
+  font-size: var(--texto-peq);
+  color: var(--texto-sec);
+}
+
+/* Fontes consultadas da página */
+.fontes {
+  margin-top: var(--esp-7);
+  padding-top: var(--esp-5);
+  border-top: 1px solid var(--borda);
+  max-width: var(--medida);
+}
+
+.fontes__titulo {
+  font-size: 1.0625rem;
+}
+
+.fontes__lista {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: var(--esp-3);
+  font-size: var(--texto-peq);
+  color: var(--texto-sec);
+}
+
+.fontes__lista a {
+  color: var(--verde-700);
+}
+
+/* ---------- 12c. Blocos de conteúdo (Sessão 3) ---------- */
+
+/* Lista com marcador */
+.lista {
+  display: grid;
+  gap: var(--esp-3);
+  margin-top: var(--esp-4);
+}
+
+.lista__item {
+  position: relative;
+  padding-left: 1.75rem;
+  color: var(--texto-sec);
+}
+
+.lista__item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--verde-600);
+}
+
+.lista__item strong {
+  color: var(--texto);
+}
+
+/* Checklist (itens a confirmar / materiais) */
+.checklist {
+  display: grid;
+  gap: var(--esp-3);
+}
+
+.checklist__item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--esp-4);
+  align-items: start;
+  padding: var(--esp-4) var(--esp-5);
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.checklist__marca {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-top: 0.1rem;
+  background: var(--verde-50);
+  border: 1.5px solid var(--verde-600);
+  border-radius: 50%;
+  font-size: 0.9375rem;
+  font-weight: var(--peso-bold);
+  color: var(--verde-900);
+}
+
+.checklist__marca::before {
+  content: "✓";
+}
+
+.checklist__texto {
+  padding-top: 0.15rem;
+  color: var(--texto-sec);
+}
+
+.checklist__texto strong {
+  color: var(--texto);
+}
+
+/* Duas colunas "pode / evite" */
+.duas-colunas {
+  display: grid;
+  gap: var(--esp-5);
+  margin-top: var(--esp-5);
+}
+
+.lista-caixa {
+  padding: var(--esp-5);
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.lista-caixa__titulo {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: 1.125rem;
+}
+
+.lista-caixa__marca {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+  background: var(--verde-50);
+  border-radius: 50%;
+  font-size: 0.9375rem;
+  font-weight: var(--peso-bold);
+  color: var(--verde-900);
+}
+
+.lista-caixa--evite .lista-caixa__marca {
+  background: var(--amarelo);
+  color: var(--texto);
+}
+
+/* Filtros de categorias (só com JavaScript) */
+.filtros {
+  display: none;
+  flex-wrap: wrap;
+  gap: var(--esp-3);
+  margin-bottom: var(--esp-6);
+}
+
+html.js .filtros {
+  display: flex;
+}
+
+.filtro {
+  padding: 0.5rem 1.125rem;
+  background: var(--branco);
+  border: 1.5px solid var(--borda);
+  border-radius: var(--raio-pill);
+  font-size: 1rem;
+  font-weight: var(--peso-medio);
+  color: var(--texto);
+  transition: background-color var(--trans), border-color var(--trans),
+    color var(--trans);
+}
+
+.filtro:hover {
+  border-color: var(--verde-600);
+}
+
+.filtro[aria-pressed="true"] {
+  background: var(--verde-900);
+  border-color: var(--verde-900);
+  color: var(--branco);
+}
+
+/* ---------- 12d. Card de espécie ---------- */
+.planta {
+  display: flex;
+  flex-direction: column;
+  padding: var(--esp-6);
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  transition: transform var(--trans), box-shadow var(--trans),
+    border-color var(--trans);
+}
+
+.planta:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-2);
+  border-color: var(--verde-600);
+}
+
+.planta[hidden] {
+  display: none;
+}
+
+.planta__cabecalho {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-4);
+}
+
+.planta__icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  flex: none;
+  background: var(--verde-50);
+  border-radius: 50%;
+  color: var(--verde-900);
+}
+
+.planta__icone svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.planta__nome {
+  font-size: var(--texto-sub);
+}
+
+.planta__categoria {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: var(--texto-peq);
+  font-weight: var(--peso-medio);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--verde-700);
+}
+
+.planta__texto {
+  margin-top: var(--esp-4);
+  font-size: 1rem;
+  color: var(--texto-sec);
+}
+
+.planta__dados {
+  display: grid;
+  gap: var(--esp-3);
+  margin-top: var(--esp-5);
+  padding-top: var(--esp-4);
+  border-top: 1px solid var(--borda);
+}
+
+.planta__dado {
+  display: grid;
+  grid-template-columns: minmax(4.75rem, 6rem) 1fr;
+  gap: var(--esp-3);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.planta__rotulo {
+  font-weight: var(--peso-semi);
+  color: var(--verde-900);
+}
+
+.planta__valor {
+  color: var(--texto-sec);
+}
+
+.planta__dica {
+  margin-top: var(--esp-5);
+  padding: var(--esp-3) var(--esp-4);
+  background: var(--verde-50);
+  border-left: 3px solid var(--amarelo);
+  border-radius: 0 var(--raio-peq) var(--raio-peq) 0;
+  font-size: 0.9375rem;
+  color: var(--texto);
+}
+
 /* ---------- 13. Responsivo ---------- */
 @media (min-width: 56rem) {
   .hero__interno {
@@ -868,6 +1307,23 @@ button {
 
   .rodape__grid {
     grid-template-columns: 1.5fr 1fr 1.2fr;
+  }
+
+  .indice__lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .duas-colunas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guia-nav:not(.guia-nav--unica) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guia-nav__card--proximo {
+    text-align: right;
+    align-items: flex-end;
   }
 }
 

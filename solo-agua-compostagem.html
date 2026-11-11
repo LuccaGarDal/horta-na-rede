@@ -55,8 +55,15 @@
 
   <main id="conteudo" tabindex="-1">
 
+    <!-- ================= Capa ================= -->
     <section class="pagina-capa">
       <div class="container">
+        <nav class="trilha" aria-label="Trilha de navegação">
+          <ol class="trilha__lista">
+            <li class="trilha__item"><a href="index.html">Início</a></li>
+            <li class="trilha__item"><span aria-current="page">Solo, água e compostagem</span></li>
+          </ol>
+        </nav>
         <p class="rotulo">Guia 3</p>
         <h1 class="pagina-capa__titulo">Solo, água e compostagem</h1>
         <p class="pagina-capa__resumo">Entenda a diferença entre terra e substrato, regue sem
@@ -64,24 +71,294 @@
       </div>
     </section>
 
+    <!-- ================= Aviso e sumário ================= -->
     <section class="secao" aria-labelledby="titulo-conteudo">
       <div class="container">
         <div class="aviso">
-          <h2 class="aviso__titulo" id="titulo-conteudo">Página em preparação</h2>
-          <p class="aviso__texto">Os três blocos abaixo estão em redação, com base nas fontes
-            técnicas já consultadas. O conteúdo completo — incluindo passo a passo de
-            compostagem e cuidados com a rega — será publicado após a revisão.</p>
+          <h2 class="aviso__titulo" id="titulo-conteudo">Conteúdo em revisão editorial</h2>
+          <p class="aviso__texto">Os três blocos desta página foram redigidos a partir das fontes
+            técnicas listadas ao final (consulta em 11/11/2026) e seguem em revisão antes da
+            publicação final. O método de compostagem escolhido define as regras — siga sempre as
+            orientações do sistema que você usar.</p>
         </div>
 
+        <nav class="indice" aria-labelledby="titulo-indice">
+          <h2 class="indice__titulo" id="titulo-indice">Nesta página</h2>
+          <ol class="indice__lista">
+            <li class="indice__item"><a class="indice__link" href="#solo">Solo e substrato</a></li>
+            <li class="indice__item"><a class="indice__link" href="#agua">Uso consciente da água</a></li>
+            <li class="indice__item"><a class="indice__link" href="#compostagem">Compostagem e resíduos</a></li>
+            <li class="indice__item"><a class="indice__link" href="#fontes">Fontes consultadas</a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= A. Solo e substrato ================= -->
+    <section class="secao secao--continua" id="solo" aria-labelledby="titulo-solo">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Bloco A</p>
+          <h2 class="secao__titulo" id="titulo-solo">Solo e substrato</h2>
+          <p class="secao__resumo">É o que sustenta a planta dentro do vaso. Uma boa mistura é
+            leve, arejada e drena o excesso de água.</p>
+        </div>
+
+        <div class="grade grade--2">
+          <div class="bloco">
+            <h3 class="bloco__titulo">Terra comum ou substrato?</h3>
+            <ul class="lista">
+              <li class="lista__item"><strong>Terra do quintal</strong> pode ser pesada e
+                compactar dentro do vaso, reduzindo o ar nas raízes.</li>
+              <li class="lista__item"><strong>Substrato comercial</strong> é formulado para
+                permanecer leve e arejado, mantendo a estrutura mesmo depois das regas.</li>
+              <li class="lista__item">Se usar terra do próprio terreno, misture com matéria
+                orgânica bem curtida e areia para melhorar a drenagem, e observe como ela se
+                comporta no vaso ao longo das semanas.</li>
+            </ul>
+          </div>
+
+          <div class="bloco">
+            <h3 class="bloco__titulo">Drenagem: o que observar</h3>
+            <ul class="lista">
+              <li class="lista__item">O recipiente precisa ter <strong>furos no fundo</strong> —
+                é por eles que escorre o excesso de água.</li>
+              <li class="lista__item">A água não pode ficar parada: o encharcamento causa
+                <strong>apodrecimento de raízes</strong> (Embrapa).</li>
+              <li class="lista__item">Ao regar pela primeira vez, veja se a água escoa com
+                facilidade; se demorar, o substrato está compactado demais.</li>
+              <li class="lista__item">Esvazie o prato ou a bandeja depois de alguns minutos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="aviso aviso--cheio">
+          <h3 class="aviso__titulo">Origem do material</h3>
+          <p class="aviso__texto">Evite retirar terra de áreas protegidas, parques ou terrenos de
+            origem desconhecida, e não use materiais que guardaram produtos químicos. A segurança
+            do substrato vale para quem vai consumir as folhas colhidas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= B. Água ================= -->
+    <section class="secao secao--verde" id="agua" aria-labelledby="titulo-agua">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Bloco B</p>
+          <h2 class="secao__titulo" id="titulo-agua">Uso consciente da água</h2>
+          <p class="secao__resumo">Falta de água prejudica o transporte de nutrientes; excesso
+            causa apodrecimento de raízes. O ponto certo se descobre observando o substrato
+            (Embrapa).</p>
+        </div>
+
+        <div class="grade grade--3">
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M12 3.5S17.5 9.4 17.5 13.5a5.5 5.5 0 0 1-11 0C6.5 9.4 12 3.5 12 3.5z"/>
+                <path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">1. Confira antes de regar</h3>
+            <p class="dica__texto">Coloque o dedo no substrato. Se estiver úmido logo abaixo da
+              superfície, espere. A régua fixa “todo dia” não considera clima, vaso ou espécie.</p>
+          </article>
+
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 6.5h9a3.5 3.5 0 0 1 3.5 3.5v0a3.5 3.5 0 0 1-3.5 3.5H8"/>
+                <path d="M11 10 8 13.5 11 17"/>
+                <path d="M17 16.5c1.5 1.2 2.3 2.3 2.3 3.2a2.3 2.3 0 0 1-4.6 0c0-.9.8-2 2.3-3.2z"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">2. Regue no solo</h3>
+            <p class="dica__texto">Despeje a água direto no substrato, sem desperdício, e evite
+              encharcar as folhas. Ajuste a quantidade ao tamanho do vaso e ao calor do dia.</p>
+          </article>
+
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 12a8 8 0 0 1 16 0"/>
+                <path d="M12 12v5.5"/>
+                <path d="M9.5 17.5h5"/>
+                <path d="M4 12h2.5M17.5 12H20"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">3. Ajuste ao contexto</h3>
+            <p class="dica__texto">Calor, vento, chuva, espécie e volume do vaso mudam a
+              frequência. Em dias quentes e em hortas verticais, o substrato seca mais rápido.</p>
+          </article>
+        </div>
+
+        <div class="aviso aviso--cheio">
+          <h3 class="aviso__titulo">Água da chuva e armazenamento seguro</h3>
+          <p class="aviso__texto">Aproveitar água da chuva só é recomendado quando há
+            <strong>coleta e armazenamento seguros</strong>: recipiente limpo, tampado, sem
+            contaminação e sem risco de proliferação de mosquitos. Água que teve contato com
+            produtos de limpeza, combustíveis ou outros contaminantes <strong>não deve</strong>
+            ser usada na horta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= C. Compostagem ================= -->
+    <section class="secao" id="compostagem" aria-labelledby="titulo-compostagem">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Bloco C</p>
+          <h2 class="secao__titulo" id="titulo-compostagem">Compostagem e resíduos orgânicos</h2>
+          <p class="secao__resumo">Compostagem é transformar restos vegetais da cozinha em
+            adubo orgânico, por ação de micro-organismos. Em vez de virar lixo, a matéria retorna
+            à terra — e alimenta a própria horta.</p>
+        </div>
+
+        <!-- Pode / Evite -->
+        <div class="duas-colunas">
+          <div class="lista-caixa">
+            <h3 class="lista-caixa__titulo">
+              <span class="lista-caixa__marca" aria-hidden="true">✓</span>
+              Pode entrar na composteira
+            </h3>
+            <ul class="lista">
+              <li class="lista__item">Cascas e restos vegetais crus (legumes, verduras, batata,
+                cenoura).</li>
+              <li class="lista__item">Borra de café e filtros de papel sem plástico.</li>
+              <li class="lista__item">Cascas de ovo (lavar e triturar).</li>
+              <li class="lista__item">Folhas secas, aparas de grama, palha e serragem.</li>
+              <li class="lista__item">Cartão e papelão picado, sem plastificação.</li>
+            </ul>
+          </div>
+
+          <div class="lista-caixa lista-caixa--evite">
+            <h3 class="lista-caixa__titulo">
+              <span class="lista-caixa__marca" aria-hidden="true">!</span>
+              Melhor evitar
+            </h3>
+            <ul class="lista">
+              <li class="lista__item">Carne, peixe e ossos.</li>
+              <li class="lista__item">Gorduras, óleos e frituras.</li>
+              <li class="lista__item">Alimentos salgados ou muito temperados.</li>
+              <li class="lista__item">Laticínios e restos cozidos — podem gerar odor e atrair
+                animais em composteiras domésticas simples.</li>
+              <li class="lista__item">Resíduos de animais domésticos e materiais de origem
+                desconhecida.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="secao__cabecalho esp-topo">
+          <h2 class="secao__titulo" id="titulo-equilibrio">Matéria verde e matéria seca</h2>
+          <p class="secao__resumo">O equilíbrio é o segredo do cheiro bom: alterne uma camada
+            úmida (nitrogênio) com uma camada seca (carbono). Como referência, o MMA orienta
+            <strong>duas partes de matéria seca para cada parte de resíduo úmido</strong> — na
+            prática, cubra sempre o que você jogou.</p>
+        </div>
+
+        <ul class="etiquetas" aria-label="Exemplos de matéria verde e seca">
+          <li class="etiqueta">Verde: cascas de legumes</li>
+          <li class="etiqueta">Verde: borra de café</li>
+          <li class="etiqueta">Verde: grama fresca</li>
+          <li class="etiqueta">Seca: folhas secas</li>
+          <li class="etiqueta">Seca: palha e serragem</li>
+          <li class="etiqueta">Seca: cartão picado</li>
+        </ul>
+
+        <!-- Passo a passo -->
+        <div class="bloco esp-topo">
+          <h3 class="bloco__titulo">Passo a passo da compostagem doméstica</h3>
+          <ol class="passos">
+            <li class="passos__item">
+              <span class="passos__numero" aria-hidden="true"></span>
+              <div class="passos__texto"><strong>Separe na origem</strong> os resíduos em pelo
+                menos três frações: orgânicos, recicláveis secos e rejeitos (Embrapa; Epagri).</div>
+            </li>
+            <li class="passos__item">
+              <span class="passos__numero" aria-hidden="true"></span>
+              <div class="passos__texto"><strong>Prepare a base</strong> da composteira com uma
+                camada de matéria seca no fundo, para absorver umidade e arejar.</div>
+            </li>
+            <li class="passos__item">
+              <span class="passos__numero" aria-hidden="true"></span>
+              <div class="passos__texto"><strong>Adicione os resíduos</strong> e cubra cada camada
+                com matéria seca — resíduo exposto atrai insetos e gera odor.</div>
+            </li>
+            <li class="passos__item">
+              <span class="passos__numero" aria-hidden="true"></span>
+              <div class="passos__texto"><strong>Revolva de vez em quando</strong> para arejar e
+                conferir a umidade: úmido, mas sem água escorrendo.</div>
+            </li>
+            <li class="passos__item">
+              <span class="passos__numero" aria-hidden="true"></span>
+              <div class="passos__texto"><strong>Aguarde a maturação</strong> sem retirar o
+                material antes da hora — composto incompleto não serve como adubo.</div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Quando está pronto -->
         <div class="bloco">
-          <h3 class="bloco__titulo">Temas que farão parte desta página</h3>
-          <ul class="etiquetas">
-            <li class="etiqueta">Solo e substrato</li>
-            <li class="etiqueta">Drenagem e recipientes</li>
-            <li class="etiqueta">Uso consciente da água</li>
-            <li class="etiqueta">Compostagem e resíduos orgânicos</li>
+          <h3 class="bloco__titulo">Quando o composto está pronto?</h3>
+          <ul class="lista">
+            <li class="lista__item">Cor <strong>marrom escura</strong> e textura uniforme.</li>
+            <li class="lista__item">Cheiro de terra, <strong>sem cheiro de resíduo</strong>.</li>
+            <li class="lista__item"><strong>Sem restos identificáveis</strong> do que foi
+              depositado.</li>
+            <li class="lista__item">Prazo típico de <strong>45 a 60 dias</strong>, variando com
+              material, clima e manejo; a Embrapa cita de 9 a 16 semanas para compostagem caseira
+              (Epagri; Embrapa).</li>
           </ul>
         </div>
+
+        <!-- Chorume -->
+        <div class="bloco">
+          <h3 class="bloco__titulo">E o chorume?</h3>
+          <ul class="lista">
+            <li class="lista__item">Em composteiras domésticas, o chorume pode ser aproveitado
+              <strong>diluído na proporção de 1 litro para 20 litros de água</strong> (Embrapa).</li>
+            <li class="lista__item">Em vasos, cerca de <strong>100 ml da solução a cada 10
+              dias</strong> (Embrapa).</li>
+            <li class="lista__item">Chorume puro, sem diluição, pode queimar as raízes.</li>
+          </ul>
+        </div>
+
+        <div class="aviso aviso--cheio">
+          <h3 class="aviso__titulo">Resíduo fresco não é adubo</h3>
+          <p class="aviso__texto">Não coloque restos de cozinha diretamente no vaso como se fossem
+            adubo: ainda não passaram pelo processo de decomposição e podem apodrecer, atrair
+            pragas e competir com a planta. Use somente composto já estabilizado.</p>
+        </div>
+
+        <!-- Fontes -->
+        <div class="fontes" id="fontes">
+          <h2 class="fontes__titulo">Fontes desta página</h2>
+          <ul class="fontes__lista">
+            <li>Embrapa. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1022380/1/Compostagemcaseiradelixoorganicodomestico.pdf"><em>Compostagem caseira de lixo orgânico doméstico</em></a>. Acesso em 11/11/2026.</li>
+            <li>Epagri (SC). <a href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">Como fazer uma composteira doméstica: passo a passo</a> (2025). Acesso em 11/11/2026.</li>
+            <li>Ministério das Cidades / MMA. <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/protegeer/biblioteca/CompostagemDomsticaComunitriaeInstitucionaldeResduosOrgnicosMMA.pdf"><em>Compostagem doméstica, comunitária e institucional de resíduos orgânicos</em></a>. Acesso em 11/11/2026.</li>
+            <li>Embrapa Hortaliças. <a href="https://www.embrapa.br/web/hortalicas/hortalica-nao-e-so-salada/secoes/compostagem"><em>Compostagem</em></a> (seção do portal). Acesso em 11/11/2026.</li>
+            <li>Embrapa Hortaliças. <a href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/750396/horta-em-pequenos-espacos"><em>Horta em pequenos espaços</em></a> (folder). Acesso em 11/11/2026.</li>
+          </ul>
+        </div>
+
+        <!-- Navegação entre guias -->
+        <nav class="guia-nav" aria-label="Navegar entre os guias">
+          <a class="guia-nav__card" href="guia-de-plantas.html">
+            <span class="guia-nav__sentido">← Guia anterior</span>
+            <span class="guia-nav__titulo">Guia de plantas</span>
+            <span class="guia-nav__resumo">Escolher espécies adequadas ao seu espaço.</span>
+          </a>
+          <a class="guia-nav__card guia-nav__card--proximo" href="atividade-pratica.html">
+            <span class="guia-nav__sentido">Próximo →</span>
+            <span class="guia-nav__titulo">Atividade prática</span>
+            <span class="guia-nav__resumo">Roteiro da oficina e materiais de apoio.</span>
+          </a>
+        </nav>
       </div>
     </section>
 
@@ -119,8 +396,16 @@
           <h2 class="rodape__titulo">Referências</h2>
           <ul class="rodape__lista">
             <li>
-              <a class="rodape__link" href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/750396/horta-em-pequenos-espacos">
-                Embrapa Hortaliças — Hortas em pequenos espaços&nbsp;↗</a>
+              <a class="rodape__link" href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/927690/horta-em-pequenos-espacos">
+                Embrapa — Horta em pequenos espaços&nbsp;↗</a>
+            </li>
+            <li>
+              <a class="rodape__link" href="https://www.infoteca.cnptia.embrapa.br/bitstream/doc/981610/1/DOC13004.pdf">
+                Embrapa — Plantas condimentares&nbsp;↗</a>
+            </li>
+            <li>
+              <a class="rodape__link" href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1022380/1/Compostagemcaseiradelixoorganicodomestico.pdf">
+                Embrapa — Compostagem caseira&nbsp;↗</a>
             </li>
             <li>
               <a class="rodape__link" href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
@@ -129,10 +414,6 @@
             <li>
               <a class="rodape__link" href="https://brasil.un.org/pt-br/sdgs/12">
                 ONU Brasil — ODS 12&nbsp;↗</a>
-            </li>
-            <li>
-              <a class="rodape__link" href="https://www.ipea.gov.br/ods/ods12.html">
-                Ipea — ODS 12 e metas&nbsp;↗</a>
             </li>
           </ul>
         </div>
@@ -144,7 +425,7 @@
               projeto.</span></li>
             <li><span class="rodape__link">Conteúdo educativo gratuito, sem coleta de dados
               pessoais.</span></li>
-            <li><span class="rodape__link">Fontes técnicas consultadas em 10/11/2026.</span></li>
+            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026.</span></li>
           </ul>
         </div>
       </div>

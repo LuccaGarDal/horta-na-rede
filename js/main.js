@@ -84,4 +84,31 @@
   document.querySelectorAll("[data-ano]").forEach(function (elemento) {
     elemento.textContent = ano;
   });
+
+  /* ---------- Filtros do guia de plantas (opcional, progressivo) ----------
+     Sem JavaScript todos os cards ficam visíveis e os botões não aparecem. */
+  var filtros = document.querySelector("[data-filtros]");
+  if (filtros) {
+    var botoes = Array.prototype.slice.call(
+      filtros.querySelectorAll("[data-filtro]")
+    );
+    var cards = Array.prototype.slice.call(
+      document.querySelectorAll("[data-categoria]")
+    );
+
+    botoes.forEach(function (botao) {
+      botao.addEventListener("click", function () {
+        var valor = botao.getAttribute("data-filtro");
+
+        botoes.forEach(function (outro) {
+          outro.setAttribute("aria-pressed", String(outro === botao));
+        });
+
+        cards.forEach(function (card) {
+          var categoria = card.getAttribute("data-categoria");
+          card.hidden = !(valor === "todos" || categoria === valor);
+        });
+      });
+    });
+  }
 })();

@@ -55,8 +55,15 @@
 
   <main id="conteudo" tabindex="-1">
 
+    <!-- ================= Capa ================= -->
     <section class="pagina-capa">
       <div class="container">
+        <nav class="trilha" aria-label="Trilha de navegação">
+          <ol class="trilha__lista">
+            <li class="trilha__item"><a href="index.html">Início</a></li>
+            <li class="trilha__item"><span aria-current="page">Guia de plantas</span></li>
+          </ol>
+        </nav>
         <p class="rotulo">Guia 2</p>
         <h1 class="pagina-capa__titulo">Guia de plantas</h1>
         <p class="pagina-capa__resumo">Um ponto de partida para escolher temperos e folhas
@@ -65,27 +72,377 @@
       </div>
     </section>
 
+    <!-- ================= Aviso editorial e sumário ================= -->
     <section class="secao" aria-labelledby="titulo-conteudo">
       <div class="container">
         <div class="aviso">
-          <h2 class="aviso__titulo" id="titulo-conteudo">Guia em preparação</h2>
-          <p class="aviso__texto">Os cards completos de cada espécie — luz, rega, recipiente e
-            dica para iniciantes — estão em redação. As orientações serão validadas em fontes de
-            extensão rural antes da publicação, evitando regras absolutas como “regar todo
-            dia”.</p>
+          <h2 class="aviso__titulo" id="titulo-conteudo">Como ler este guia</h2>
+          <p class="aviso__texto">As orientações abaixo são <strong>gerais</strong>: a necessidade
+            de luz e de água muda conforme o clima, a estação, a variedade, o tamanho do vaso e as
+            condições do ambiente. Em vez de seguir regras fixas como “regar todo dia”, verifique a
+            umidade do substrato com o dedo e observe a sua planta. Conteúdo em revisão editorial,
+            com fontes consultadas em 11/11/2026.</p>
         </div>
 
-        <div class="bloco">
-          <h3 class="bloco__titulo">Espécies em estudo para o conteúdo inicial</h3>
-          <ul class="etiquetas">
-            <li class="etiqueta">Cebolinha</li>
-            <li class="etiqueta">Salsinha</li>
-            <li class="etiqueta">Manjericão</li>
-            <li class="etiqueta">Hortelã</li>
-            <li class="etiqueta">Alface</li>
-            <li class="etiqueta">Rúcula</li>
+        <nav class="indice" aria-labelledby="titulo-indice">
+          <h2 class="indice__titulo" id="titulo-indice">Nesta página</h2>
+          <ol class="indice__lista">
+            <li class="indice__item"><a class="indice__link" href="#como-escolher">Como escolher</a></li>
+            <li class="indice__item"><a class="indice__link" href="#plantas">As seis plantas</a></li>
+            <li class="indice__item"><a class="indice__link" href="#cuidados">Cuidados do dia a dia</a></li>
+            <li class="indice__item"><a class="indice__link" href="#fontes">Fontes consultadas</a></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= Como escolher ================= -->
+    <section class="secao secao--continua" id="como-escolher" aria-labelledby="titulo-escolher">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Antes dos cards</p>
+          <h2 class="secao__titulo" id="titulo-escolher">Como escolher as primeiras plantas</h2>
+          <p class="secao__resumo">Quatro perguntas rápidas resolvem a maior parte da escolha.
+            Responda com o que você observou no seu espaço.</p>
+        </div>
+
+        <div class="grade grade--4">
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.2 5.2l1.8 1.8M17 17l1.8 1.8M18.8 5.2 17 7M7 17l-1.8 1.8"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">Quanta luz tem?</h3>
+            <p class="dica__texto">Registre por onde o sol passa no seu espaço. O local precisa
+              receber sol em pelo menos um período do dia para a maioria das hortaliças.</p>
+          </article>
+
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M5 8.5h14l-1.6 10a2 2 0 0 1-2 1.7H8.6a2 2 0 0 1-2-1.7z"/>
+                <path d="M4.5 8.5h15"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">Quanto espaço?</h3>
+            <p class="dica__texto">O recipiente define o tamanho da planta. Raízes precisam de
+              volume: um vaso raso serve para folhas curtas, mas não para plantas de porte maior.</p>
+          </article>
+
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="12" cy="12" r="8.5"/>
+                <path d="M12 7v5.2l3.2 2"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">Qual é a sua rotina?</h3>
+            <p class="dica__texto">Se você viaja ou esquece de regar, prefira plantas mais
+              tolerantes e comece com poucas. Horta boa é a que a sua rotina acompanha.</p>
+          </article>
+
+          <article class="dica">
+            <span class="dica__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M12 3.5c3 4 5 6.6 5 9.2a5 5 0 0 1-10 0c0-2.6 2-5.2 5-9.2z"/>
+              </svg>
+            </span>
+            <h3 class="dica__titulo">Como está o clima?</h3>
+            <p class="dica__texto">Calor intenso e frio mudam o comportamento da planta. Em períodos
+              quentes, algumas folhosas preferem sol da manhã e proteção no calor da tarde.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= As seis plantas ================= -->
+    <section class="secao secao--verde" id="plantas" aria-labelledby="titulo-plantas">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Espécies para iniciantes</p>
+          <h2 class="secao__titulo" id="titulo-plantas">As seis plantas deste guia</h2>
+          <p class="secao__resumo">Cada card traz descrição, necessidade geral de luz, orientação de
+            rega, tipo de recipiente e uma dica para começar. O filtro abaixo aparece apenas se o
+            seu navegador tiver JavaScript — sem ele, todas as plantas ficam visíveis.</p>
+        </div>
+
+        <div class="filtros" data-filtros role="group" aria-label="Filtrar plantas por categoria">
+          <button class="filtro" type="button" data-filtro="todos" aria-pressed="true">Todas</button>
+          <button class="filtro" type="button" data-filtro="tempero" aria-pressed="false">Temperos e ervas</button>
+          <button class="filtro" type="button" data-filtro="folhosa" aria-pressed="false">Folhosas</button>
+        </div>
+
+        <div class="grade grade--3" id="lista-plantas">
+
+          <!-- Cebolinha -->
+          <article class="planta" data-categoria="tempero">
+            <div class="planta__cabecalho">
+              <span class="planta__icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                     stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M9 21c0-4.5.8-8 3-11"/>
+                  <path d="M12 10c-2.6-1.4-4.6-3.4-5.5-6 2.9.3 5.4 1.7 7 4"/>
+                  <path d="M13.5 12.5c2.4-1.2 4-3.2 4.8-5.8-2.7.5-4.9 2-6.2 4.2"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="planta__nome">Cebolinha</h3>
+                <span class="planta__categoria">Tempero</span>
+              </div>
+            </div>
+            <p class="planta__texto">Folhas tubulares frescas, colhidas conforme a necessidade. Uma
+              das mais comuns na cozinha brasileira e de cultivo tranquilo em vaso.</p>
+            <dl class="planta__dados">
+              <div class="planta__dado"><dt class="planta__rotulo">Luz</dt>
+                <dd class="planta__valor">Sol da manhã e boa luminosidade; tolera meia-sombra.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Rega</dt>
+                <dd class="planta__valor">Mantenha o substrato úmido, sem encharcar; cheque a umidade antes.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Recipiente</dt>
+                <dd class="planta__valor">Vaso com boa profundidade ou jardineira; acompanha bem outras ervas.</dd></div>
+            </dl>
+            <p class="planta__dica"><strong>Dica:</strong> colha cortando os talos mais externos,
+              perto do substrato — a planta continua rebrotando.</p>
+          </article>
+
+          <!-- Salsinha -->
+          <article class="planta" data-categoria="tempero">
+            <div class="planta__cabecalho">
+              <span class="planta__icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                     stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M12 21V9"/>
+                  <path d="M12 12c-3 0-5-2-5-5 3 0 5 2 5 5z"/>
+                  <path d="M12 12c3 0 5-2 5-5-3 0-5 2-5 5z"/>
+                  <path d="M12 8c-2.2-.6-3.6-2.2-4-4.5 2.4.2 4 1.5 4.6 3.4"/>
+                  <path d="M12 8c2.2-.6 3.6-2.2 4-4.5-2.4.2-4 1.5-4.6 3.4"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="planta__nome">Salsinha</h3>
+                <span class="planta__categoria">Tempero</span>
+              </div>
+            </div>
+            <p class="planta__texto">Folhas recontidas e de sabor marcante, muito usadas em saladas,
+              molhos e refogados. Forma uma raiz em cacho e gosta de espaço.</p>
+            <dl class="planta__dados">
+              <div class="planta__dado"><dt class="planta__rotulo">Luz</dt>
+                <dd class="planta__valor">Sol pleno ou meia-sombra, com boa claridade.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Rega</dt>
+                <dd class="planta__valor">Gosta de umidade regular: em vaso pequeno, resseca mais rápido.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Recipiente</dt>
+                <dd class="planta__valor">Vaso mais profundo, para acomodar a raiz em cacho.</dd></div>
+            </dl>
+            <p class="planta__dica"><strong>Dica:</strong> a semente é pequena e deve ficar rasa
+              (até cerca de 1,5 cm, segundo a Embrapa). Mantenha o substrato úmido até as primeiras
+              folhas.</p>
+          </article>
+
+          <!-- Manjericão -->
+          <article class="planta" data-categoria="tempero">
+            <div class="planta__cabecalho">
+              <span class="planta__icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                     stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M12 21V6"/>
+                  <path d="M12 10c-3.3 0-5.5-2.2-5.5-5.5C10 4.5 12 6.7 12 10z"/>
+                  <path d="M12 14c3.3 0 5.5-2.2 5.5-5.5C14 8.5 12 10.7 12 14z"/>
+                  <path d="M12 7.5c2 0 3.5-1.5 3.5-3.5-2 0-3.5 1.5-3.5 3.5z"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="planta__nome">Manjericão</h3>
+                <span class="planta__categoria">Erva</span>
+              </div>
+            </div>
+            <p class="planta__texto">Erva aromática de folhas macias, muito usada na culinária
+              italiana e brasileira. Prefere calor e boa luz.</p>
+            <dl class="planta__dados">
+              <div class="planta__dado"><dt class="planta__rotulo">Luz</dt>
+                <dd class="planta__valor">Lugar ensolarado e bem iluminado.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Rega</dt>
+                <dd class="planta__valor">Irrigar conforme a necessidade, sem encharcar o substrato.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Recipiente</dt>
+                <dd class="planta__valor">Vaso ou viveiro; o plantio em vasos pode ser feito durante todo o ano (Embrapa).</dd></div>
+            </dl>
+            <p class="planta__dica"><strong>Dica:</strong> a Embrapa orienta cobrir a semente com
+              cerca de 0,5 cm de solo leve ou serragem fina — sem apertar demais.</p>
+          </article>
+
+          <!-- Hortelã -->
+          <article class="planta" data-categoria="tempero">
+            <div class="planta__cabecalho">
+              <span class="planta__icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                     stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M12 21c0-5 1.5-9 5-12"/>
+                  <path d="M13.5 12.5c.5-3 2.5-5 5.5-5.5-.5 3.2-2.4 5.2-5.5 5.5z"/>
+                  <path d="M12 16c-2.8 0-4.8-1.8-5.5-4.8 3-.1 5.2 1.3 6.2 3.8"/>
+                  <path d="M10 8.5C9.4 6 10.3 3.8 12.5 2.5c.7 2.6.1 5-1.8 6.7"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="planta__nome">Hortelã</h3>
+                <span class="planta__categoria">Erva</span>
+              </div>
+            </div>
+            <p class="planta__texto">Aromática intensa e de crescimento vigoroso, ideal para chás e
+              temperos. Espalha-se por rizomas e estolões.</p>
+            <dl class="planta__dados">
+              <div class="planta__dado"><dt class="planta__rotulo">Luz</dt>
+                <dd class="planta__valor">Boa luminosidade; prefere solo úmido e sombra leve, mas se adapta a locais ensolarados quando bem irrigada (Embrapa Pantanal).</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Rega</dt>
+                <dd class="planta__valor">Gosta de umidade constante — o vaso precisa drenar bem para não encharcar.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Recipiente</dt>
+                <dd class="planta__valor">Vaso próprio e separado das demais plantas, para conter o crescimento.</dd></div>
+            </dl>
+            <p class="planta__dica"><strong>Dica:</strong> replante dividindo os rizomas quando a
+              planta ocupar todo o vaso — é a forma natural de multiplicar a hortelã.</p>
+          </article>
+
+          <!-- Alface -->
+          <article class="planta" data-categoria="folhosa">
+            <div class="planta__cabecalho">
+              <span class="planta__icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                     stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M12 21c-4.5 0-7.5-3-7.5-7.5S7.5 6 12 6s7.5 3 7.5 7.5S16.5 21 12 21z"/>
+                  <path d="M12 6V3"/>
+                  <path d="M12 10.5c-1.5-1-2.5-2.4-3-4.2M12 14c1.6-1 2.7-2.4 3.3-4.3M12 14c-1.6 1-2.7 2.4-3.3 4.3"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="planta__nome">Alface</h3>
+                <span class="planta__categoria">Folhosa</span>
+              </div>
+            </div>
+            <p class="planta__texto">Folhosa de ciclo curto e uma das mais populares para quem está
+              começando. Prefere temperaturas amenas.</p>
+            <dl class="planta__dados">
+              <div class="planta__dado"><dt class="planta__rotulo">Luz</dt>
+                <dd class="planta__valor">Boa claridade; a semente precisa de luz para germinar, então a semeadura é bem superficial (Embrapa).</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Rega</dt>
+                <dd class="planta__valor">Umidade regular sem encharcar; em vaso, o substrato seca mais rápido.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Recipiente</dt>
+                <dd class="planta__valor">Jardineira rasa ou vaso largo; em canteiro, a referência da Embrapa é 25 × 25 cm entre plantas.</dd></div>
+            </dl>
+            <p class="planta__dica"><strong>Dica:</strong> no calor intenso o desenvolvimento é
+              afetado — existem cultivares indicadas para o período quente (Embrapa). Observe a
+              planta e ajuste a exposição.</p>
+          </article>
+
+          <!-- Rúcula -->
+          <article class="planta" data-categoria="folhosa">
+            <div class="planta__cabecalho">
+              <span class="planta__icone" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                     stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M4.5 19.5c5-1 8.5-4.5 10.5-10.5"/>
+                  <path d="M6.5 14.5C4.5 13 3.5 10.5 3.8 7.5c3 .6 5 2.4 5.7 5"/>
+                  <path d="M10 11.5C10.7 8.7 13 6.8 16.2 6.5c-.2 3.2-2.1 5.6-5 6.7"/>
+                  <path d="M13.5 8.5c1.5-2.2 3.6-3.4 6.4-3.4-.6 2.9-2.4 4.9-5.2 5.7"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="planta__nome">Rúcula</h3>
+                <span class="planta__categoria">Folhosa</span>
+              </div>
+            </div>
+            <p class="planta__texto">Folha picante de ciclo rápido, muito usada em saladas. Cresce
+              depressa em vaso raso e aceita colheitas sucessivas.</p>
+            <dl class="planta__dados">
+              <div class="planta__dado"><dt class="planta__rotulo">Luz</dt>
+                <dd class="planta__valor">Sol pleno a meia-sombra, com boa luminosidade.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Rega</dt>
+                <dd class="planta__valor">Folhas finas perdem água rápido: mantenha o substrato úmido.</dd></div>
+              <div class="planta__dado"><dt class="planta__rotulo">Recipiente</dt>
+                <dd class="planta__valor">Vaso raso ou jardineira; pode ser semeada em fileiras.</dd></div>
+            </dl>
+            <p class="planta__dica"><strong>Dica:</strong> colha primeiro as folhas externas,
+              deixando o centro da planta continuar produzindo.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Cuidados do dia a dia ================= -->
+    <section class="secao" id="cuidados" aria-labelledby="titulo-cuidados">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <p class="rotulo">Vale para todas</p>
+          <h2 class="secao__titulo" id="titulo-cuidados">Cuidados do dia a dia</h2>
+          <p class="secao__resumo">Seis hábitos simples que evitam a maior parte dos problemas de
+            quem está começando.</p>
+        </div>
+
+        <ul class="checklist">
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Toque no substrato antes de regar.</strong> Se
+              estiver úmido por dentro, espere. A falta de água prejudica o transporte de
+              nutrientes e o excesso causa apodrecimento de raízes (Embrapa).</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Regue direto no solo</strong>, sem desperdício,
+              e esvazie o prato depois de alguns minutos.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Comece pequeno.</strong> Duas ou três plantas
+              bem cuidadas ensinam mais que dez plantas abandonadas.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Observe a planta toda semana:</strong> folhas
+              amareladas, moles, com buracos ou manchas são sinais para investigar a luz, a rega ou
+              o substrato.</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Pragas se resolvem na mão.</strong> Em horta
+              doméstica, retire lagartas e caracóis manualmente; não é preciso usar veneno
+              (Embrapa).</span>
+          </li>
+          <li class="checklist__item">
+            <span class="checklist__marca" aria-hidden="true"></span>
+            <span class="checklist__texto"><strong>Renove o que não funciona.</strong> Planta
+              definhada em vaso pequeno ou local sem luz é sinal para mudar de lugar ou de espécie —
+              não é fracasso.</span>
+          </li>
+        </ul>
+
+        <!-- Fontes -->
+        <div class="fontes" id="fontes">
+          <h2 class="fontes__titulo">Fontes desta página</h2>
+          <ul class="fontes__lista">
+            <li>Embrapa Agroindústria Tropical. Pereira, R. C. A.; Santos, O. G. <a href="https://www.infoteca.cnptia.embrapa.br/bitstream/doc/981610/1/DOC13004.pdf"><em>Plantas condimentares: cultivo e utilização</em></a>. Acesso em 11/11/2026.</li>
+            <li>Embrapa Hortaliças. <a href="https://www.infoteca.cnptia.embrapa.br/bitstream/doc/900892/1/DOC11004.pdf"><em>Manjericão</em></a> (Documento 11004). Acesso em 11/11/2026.</li>
+            <li>Embrapa Pantanal. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/809780/1/FOL90.pdf"><em>Hortelã</em></a> (Folder 90). Acesso em 11/11/2026.</li>
+            <li>Embrapa Hortaliças. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/781607/1/ct47.pdf"><em>Recomendações técnicas para o cultivo de hortaliças em agricultura familiar</em></a> (Circular Técnica 47). Acesso em 11/11/2026.</li>
+            <li>Embrapa Hortaliças. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1050963/1/Producao-de-Mudas-de-Hortalicas.pdf"><em>Produção de mudas de hortaliças</em></a>. Acesso em 11/11/2026.</li>
           </ul>
         </div>
+
+        <!-- Navegação entre guias -->
+        <nav class="guia-nav" aria-label="Navegar entre os guias">
+          <a class="guia-nav__card" href="hortas-em-pequenos-espacos.html">
+            <span class="guia-nav__sentido">← Guia anterior</span>
+            <span class="guia-nav__titulo">Hortas em pequenos espaços</span>
+            <span class="guia-nav__resumo">Avaliar luz, espaço e formatos de cultivo.</span>
+          </a>
+          <a class="guia-nav__card guia-nav__card--proximo" href="solo-agua-compostagem.html">
+            <span class="guia-nav__sentido">Próximo guia →</span>
+            <span class="guia-nav__titulo">Solo, água e compostagem</span>
+            <span class="guia-nav__resumo">Substrato, rega sem desperdício e compostagem.</span>
+          </a>
+        </nav>
       </div>
     </section>
 
@@ -123,8 +480,16 @@
           <h2 class="rodape__titulo">Referências</h2>
           <ul class="rodape__lista">
             <li>
-              <a class="rodape__link" href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/750396/horta-em-pequenos-espacos">
-                Embrapa Hortaliças — Hortas em pequenos espaços&nbsp;↗</a>
+              <a class="rodape__link" href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/927690/horta-em-pequenos-espacos">
+                Embrapa — Horta em pequenos espaços&nbsp;↗</a>
+            </li>
+            <li>
+              <a class="rodape__link" href="https://www.infoteca.cnptia.embrapa.br/bitstream/doc/981610/1/DOC13004.pdf">
+                Embrapa — Plantas condimentares&nbsp;↗</a>
+            </li>
+            <li>
+              <a class="rodape__link" href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1022380/1/Compostagemcaseiradelixoorganicodomestico.pdf">
+                Embrapa — Compostagem caseira&nbsp;↗</a>
             </li>
             <li>
               <a class="rodape__link" href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
@@ -133,10 +498,6 @@
             <li>
               <a class="rodape__link" href="https://brasil.un.org/pt-br/sdgs/12">
                 ONU Brasil — ODS 12&nbsp;↗</a>
-            </li>
-            <li>
-              <a class="rodape__link" href="https://www.ipea.gov.br/ods/ods12.html">
-                Ipea — ODS 12 e metas&nbsp;↗</a>
             </li>
           </ul>
         </div>
@@ -148,7 +509,7 @@
               projeto.</span></li>
             <li><span class="rodape__link">Conteúdo educativo gratuito, sem coleta de dados
               pessoais.</span></li>
-            <li><span class="rodape__link">Fontes técnicas consultadas em 10/11/2026.</span></li>
+            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026.</span></li>
           </ul>
         </div>
       </div>

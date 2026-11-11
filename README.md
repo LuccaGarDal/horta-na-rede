@@ -22,6 +22,9 @@ horta-na-rede/
 ├── js/main.js                    # menu móvel, cabeçalho, ano do rodapé
 ├── images/                       # ilustrações e favicon (SVG autorais)
 ├── docs/                         # registro das sessões de trabalho
+│   ├── 01-planejamento.md
+│   ├── 02-identidade-visual.md
+│   └── 03-paginas-informativas.md
 └── README.md
 ```
 
@@ -78,6 +81,7 @@ ajustes.
 git init
 git add .
 git commit -m "Sessões 1 e 2: planejamento, pesquisa e protótipo da home"
+git commit -am "Sessão 3: navegação e conteúdo das páginas informativas"
 ```
 
 ## Estado atual
@@ -86,17 +90,21 @@ git commit -m "Sessões 1 e 2: planejamento, pesquisa e protótipo da home"
       (`docs/01-planejamento.md`)
 - [x] **Sessão 2** — identidade visual e protótipo da página inicial
       (`docs/02-identidade-visual.md`)
-- [ ] Sessão 3 — estrutura e conteúdo das páginas informativas
+- [x] **Sessão 3** — navegação e páginas informativas com conteúdo
+      referenciado (`docs/03-paginas-informativas.md`)
 - [ ] Sessão 4 — conteúdo completo, imagens e referências
 - [ ] Sessão 5 — testes e publicação
 - [ ] Sessões 6–8 — oficina, avaliação e relatório
 
-As páginas internas estão navegáveis, com conteúdo sinalizado como “em
-revisão” — nenhum dado de atividade ou referência não confirmada é exibido.
+As quatro páginas internas estão navegáveis e com conteúdo: trilha de
+navegação, sumário por âncoras, navegação entre guias e “Fontes desta
+página”. As orientações seguem em **revisão editorial** — nada de dado de
+atividade ou referência não confirmada é exibido.
 
 ## Direitos autorais e fontes
 
 - Ilustrações e ícones: originais, criados para este projeto.
 - Conteúdo técnico: redação própria com base em fontes públicas consultadas
-  em 10/11/2026 (Embrapa, Epagri, Funasa, ONU Brasil, Ipea) — lista completa
-  em `docs/01-planejamento.md` e no rodapé do site.
+  em 10/11/2026 e 11/11/2026 (Embrapa, Epagri, MMA, Funasa, ONU Brasil,
+  Ipea) — lista completa em `docs/01-planejamento.md`,
+  `docs/03-paginas-informativas.md` e no rodapé do site.
