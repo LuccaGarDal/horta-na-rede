@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img"
+     aria-label="Ilustração de uma bandeja de mudas com brotos, um pacote de sementes e sementes espalhadas sobre a mesa.">
+  <defs>
+    <clipPath id="plant-moldura"><rect width="320" height="200" rx="16"/></clipPath>
+    <g id="plant-folha">
+      <path d="M0 0 C 5 -8, 16 -11, 24 -6 C 19 3, 6 6, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#plant-moldura)">
+    <!-- Fundo -->
+    <rect width="320" height="200" fill="#EEF3EA"/>
+    <circle cx="72" cy="56" r="56" fill="#E6EEE0"/>
+
+    <!-- Mesa -->
+    <rect x="0" y="150" width="320" height="50" fill="#E1E9DA"/>
+    <rect x="0" y="150" width="320" height="4" fill="#D6E0CE"/>
+
+    <!-- Pacote de sementes -->
+    <g transform="rotate(-6 116 96)">
+      <rect x="76" y="46" width="74" height="98" rx="7" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <rect x="88" y="58" width="50" height="34" rx="5" fill="#E8C66A"/>
+      <path d="M113 86 C 113 76, 108 70, 102 66" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <use href="#plant-folha" transform="translate(102 66) rotate(-150) scale(0.6)" fill="#5F8D68"/>
+      <use href="#plant-folha" transform="translate(124 70) rotate(-30) scale(0.6)" fill="#5F8D68"/>
+      <rect x="88" y="102" width="50" height="5" rx="2.5" fill="#DCE5D6"/>
+      <rect x="88" y="114" width="34" height="5" rx="2.5" fill="#DCE5D6"/>
+      <rect x="88" y="126" width="44" height="5" rx="2.5" fill="#DCE5D6"/>
+    </g>
+
+    <!-- Bandeja de mudas -->
+    <g>
+      <ellipse cx="216" cy="152" rx="94" ry="8" fill="#26332B" opacity="0.08"/>
+      <path d="M132 104 L296 104 L288 148 L140 148 Z" fill="#5F8D68"/>
+      <rect x="128" y="94" width="172" height="14" rx="6" fill="#4A7554"/>
+
+      <!-- células com brotos -->
+      <g stroke="#3E6A4B" stroke-width="2" fill="none">
+        <path d="M170 104 L166 148"/>
+        <path d="M212 104 L210 148"/>
+        <path d="M254 104 L256 148"/>
+        <path d="M136 126 L290 126"/>
+      </g>
+
+      <!-- brotos -->
+      <g>
+        <path d="M152 104 C 152 94, 150 88, 146 83" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+        <use href="#plant-folha" transform="translate(146 83) rotate(-150) scale(0.8)" fill="#5F8D68"/>
+        <use href="#plant-folha" transform="translate(158 84) rotate(-30) scale(0.8)" fill="#5F8D68"/>
+
+        <path d="M194 104 C 194 92, 194 86, 194 80" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+        <use href="#plant-folha" transform="translate(188 82) rotate(-150) scale(0.75)" fill="#4A7554"/>
+        <use href="#plant-folha" transform="translate(200 82) rotate(-30) scale(0.75)" fill="#4A7554"/>
+
+        <path d="M236 104 C 236 94, 238 88, 242 84" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+        <use href="#plant-folha" transform="translate(242 84) rotate(-30) scale(0.8)" fill="#5F8D68"/>
+        <use href="#plant-folha" transform="translate(231 85) rotate(-150) scale(0.7)" fill="#5F8D68"/>
+
+        <path d="M276 104 C 276 96, 278 90, 282 87" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+        <use href="#plant-folha" transform="translate(282 87) rotate(-30) scale(0.7)" fill="#4A7554"/>
+        <use href="#plant-folha" transform="translate(270 88) rotate(-150) scale(0.65)" fill="#5F8D68"/>
+      </g>
+    </g>
+
+    <!-- Sementes sobre a mesa -->
+    <ellipse cx="62" cy="166" rx="5" ry="3.5" transform="rotate(-20 62 166)" fill="#C9A87A"/>
+    <ellipse cx="78" cy="174" rx="5" ry="3.5" transform="rotate(12 78 174)" fill="#B8966A"/>
+    <ellipse cx="96" cy="168" rx="5" ry="3.5" transform="rotate(-8 96 168)" fill="#C9A87A"/>
+    <ellipse cx="300" cy="176" rx="5" ry="3.5" transform="rotate(18 300 176)" fill="#B8966A"/>
+  </g>
+</svg>

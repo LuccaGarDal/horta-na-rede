@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ilustração de salsinha em vaso com cachos de folhas recortadas">
+  <defs>
+    <clipPath id="planta-salsinha__area">
+      <rect width="640" height="360" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#planta-salsinha__area)">
+    <rect width="640" height="360" fill="#EEF3EA" />
+    <circle cx="106" cy="82" r="34" fill="#E8C66A" opacity=".5" />
+    <path d="M0 300h640v60H0z" fill="#DCE5D6" />
+    <ellipse cx="320" cy="300" rx="170" ry="18" fill="#26332B" opacity=".08" />
+
+    <!-- vaso -->
+    <path d="M246 220h148v60a20 20 0 0 1-20 20H266a20 20 0 0 1-20-20z" fill="#C9A87A" />
+    <rect x="236" y="206" width="168" height="26" rx="10" fill="#B8966A" />
+    <path d="M268 256h104" stroke="#B8966A" stroke-width="6" stroke-linecap="round" opacity=".55" />
+
+    <!-- caules -->
+    <g stroke="#4A7554" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M320 208c-4-40-16-68-34-88" />
+      <path d="M320 208c0-44 8-76 24-100" />
+      <path d="M320 208c-24-30-52-48-84-54" />
+      <path d="M320 208c26-28 56-44 88-48" />
+      <path d="M320 208c-2-32-2-58 2-78" />
+    </g>
+
+    <!-- folhas recortadas -->
+    <g fill="#4A7554">
+      <path d="M286 120c-16-4-26-16-24-30 10-6 22-2 28 8 2-14 12-24 26-22 6 10 2 24-10 32 12 2 20 14 18 26-12 6-24 0-30-10-4 10-14 16-26 14-4-10 2-18 18-18z" />
+      <path d="M344 108c16-4 26-16 24-30-10-6-22-2-28 8-2-14-12-24-26-22-6 10-2 24 10 32-12 2-20 14-18 26 12 6 24 0 30-10 4 10 14 16 26 14 4-10-2-18-18-18z" />
+    </g>
+    <g fill="#5F8D68">
+      <path d="M236 154c-18-2-30-14-30-30 12-8 26-4 34 6 0-16 10-28 26-26 6 12 0 26-12 34 14 4 22 16 20 30-14 4-26-4-32-16-6 10-16 16-28 14-4-10 4-16 22-12z" />
+      <path d="M404 160c18-2 30-14 30-30-12-8-26-4-34 6 0-16-10-28-26-26-6 12 0 26 12 34-14 4-22 16-20 30 14 4 26-4 32-16 6 10 16 16 28 14 4-10-4-16-22-12z" />
+      <path d="M322 130c-14-4-22-16-18-30 10-6 22-2 28 8 2-14 12-22 26-20 4 10 0 22-12 30 12 4 18 16 14 28-12 4-24-2-30-14-4 8-12 14-24 14-4-8 2-14 16-16z" />
+    </g>
+    <g stroke="#DCE5D6" stroke-width="3" fill="none" opacity=".75">
+      <path d="M286 108l-8-14M344 96l8-14M322 116v-16M252 140l-8-12M388 146l8-12" />
+    </g>
+  </g>
+</svg>

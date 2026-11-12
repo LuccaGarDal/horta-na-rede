@@ -65,10 +65,17 @@
           </ol>
         </nav>
         <p class="rotulo">Guia 2</p>
-        <h1 class="pagina-capa__titulo">Guia de plantas</h1>
-        <p class="pagina-capa__resumo">Um ponto de partida para escolher temperos e folhas
-          adequados ao seu espaço, à sua rotina e ao seu clima — sem exigir experiência
-          anterior.</p>
+        <div class="pagina-capa__interno">
+          <div>
+            <h1 class="pagina-capa__titulo">Guia de plantas</h1>
+            <p class="pagina-capa__resumo">Um ponto de partida para escolher temperos e folhas
+              adequados ao seu espaço, à sua rotina e ao seu clima — sem exigir experiência
+              anterior.</p>
+          </div>
+          <img class="pagina-capa__imagem" src="images/capa-plantas.svg" width="440" height="330"
+               alt="Ilustração de cinco vasos em fileira com etiquetas de plantio, cada um com uma
+                    planta diferente — cebolinha, salsinha, manjericão, hortelã e alface.">
+        </div>
       </div>
     </section>
 
@@ -80,8 +87,8 @@
           <p class="aviso__texto">As orientações abaixo são <strong>gerais</strong>: a necessidade
             de luz e de água muda conforme o clima, a estação, a variedade, o tamanho do vaso e as
             condições do ambiente. Em vez de seguir regras fixas como “regar todo dia”, verifique a
-            umidade do substrato com o dedo e observe a sua planta. Conteúdo em revisão editorial,
-            com fontes consultadas em 11/11/2026.</p>
+            umidade do substrato com o dedo e observe a sua planta. Conteúdo revisado em
+            12/11/2026, com fontes consultadas em 11/11/2026 e links conferidos.</p>
         </div>
 
         <nav class="indice" aria-labelledby="titulo-indice">
@@ -182,6 +189,9 @@
 
           <!-- Cebolinha -->
           <article class="planta" data-categoria="tempero">
+            <img class="planta__ilustracao" src="images/planta-cebolinha.svg" width="640" height="360"
+                 loading="lazy"
+                 alt="Ilustração de cebolinha em vaso, com folhas finas e eretas de tom verde.">
             <div class="planta__cabecalho">
               <span class="planta__icone" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
@@ -212,6 +222,9 @@
 
           <!-- Salsinha -->
           <article class="planta" data-categoria="tempero">
+            <img class="planta__ilustracao" src="images/planta-salsinha.svg" width="640" height="360"
+                 loading="lazy"
+                 alt="Ilustração de salsinha em vaso, com cachos de folhas recortadas.">
             <div class="planta__cabecalho">
               <span class="planta__icone" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
@@ -238,13 +251,16 @@
               <div class="planta__dado"><dt class="planta__rotulo">Recipiente</dt>
                 <dd class="planta__valor">Vaso mais profundo, para acomodar a raiz em cacho.</dd></div>
             </dl>
-            <p class="planta__dica"><strong>Dica:</strong> a semente é pequena e deve ficar rasa
-              (até cerca de 1,5 cm, segundo a Embrapa). Mantenha o substrato úmido até as primeiras
-              folhas.</p>
+            <p class="planta__dica"><strong>Dica:</strong> a semente é pequena e deve ficar rasa:
+              a Embrapa recomenda semear salsinha e coentro a 0,5–1 cm de profundidade. Mantenha o
+              substrato úmido até as primeiras folhas.</p>
           </article>
 
           <!-- Manjericão -->
           <article class="planta" data-categoria="tempero">
+            <img class="planta__ilustracao" src="images/planta-manjericao.svg" width="640" height="360"
+                 loading="lazy"
+                 alt="Ilustração de manjericão em vaso terracota, com folhas arredondadas verdes.">
             <div class="planta__cabecalho">
               <span class="planta__icone" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
@@ -276,6 +292,9 @@
 
           <!-- Hortelã -->
           <article class="planta" data-categoria="tempero">
+            <img class="planta__ilustracao" src="images/planta-hortela.svg" width="640" height="360"
+                 loading="lazy"
+                 alt="Ilustração de hortelã em vaso, com caules ramificados e folhas serrilhadas.">
             <div class="planta__cabecalho">
               <span class="planta__icone" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
@@ -307,6 +326,9 @@
 
           <!-- Alface -->
           <article class="planta" data-categoria="folhosa">
+            <img class="planta__ilustracao" src="images/planta-alface.svg" width="640" height="360"
+                 loading="lazy"
+                 alt="Ilustração de alface em canteiro, com folhas largas e onduladas.">
             <div class="planta__cabecalho">
               <span class="planta__icone" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
@@ -338,6 +360,9 @@
 
           <!-- Rúcula -->
           <article class="planta" data-categoria="folhosa">
+            <img class="planta__ilustracao" src="images/planta-rucula.svg" width="640" height="360"
+                 loading="lazy"
+                 alt="Ilustração de rúcula em canteiro, com folhas lobuladas esverdeadas.">
             <div class="planta__cabecalho">
               <span class="planta__icone" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
@@ -492,7 +517,7 @@
                 Embrapa — Compostagem caseira&nbsp;↗</a>
             </li>
             <li>
-              <a class="rodape__link" href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
+              <a class="rodape__link" href="https://blog.epagri.sc.gov.br/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
                 Epagri — Composteira doméstica&nbsp;↗</a>
             </li>
             <li>
@@ -509,7 +534,8 @@
               projeto.</span></li>
             <li><span class="rodape__link">Conteúdo educativo gratuito, sem coleta de dados
               pessoais.</span></li>
-            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026.</span></li>
+            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026 e revisadas
+              em 12/11/2026.</span></li>
           </ul>
         </div>
       </div>

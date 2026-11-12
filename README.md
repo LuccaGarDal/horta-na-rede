@@ -24,7 +24,8 @@ horta-na-rede/
 ├── docs/                         # registro das sessões de trabalho
 │   ├── 01-planejamento.md
 │   ├── 02-identidade-visual.md
-│   └── 03-paginas-informativas.md
+│   ├── 03-paginas-informativas.md
+│   └── 04-revisao-imagens-referencias.md
 └── README.md
 ```
 
@@ -82,6 +83,7 @@ git init
 git add .
 git commit -m "Sessões 1 e 2: planejamento, pesquisa e protótipo da home"
 git commit -am "Sessão 3: navegação e conteúdo das páginas informativas"
+git commit -am "Sessão 4: revisão editorial, ilustrações SVG e conferência de referências"
 ```
 
 ## Estado atual
@@ -92,19 +94,23 @@ git commit -am "Sessão 3: navegação e conteúdo das páginas informativas"
       (`docs/02-identidade-visual.md`)
 - [x] **Sessão 3** — navegação e páginas informativas com conteúdo
       referenciado (`docs/03-paginas-informativas.md`)
-- [ ] Sessão 4 — conteúdo completo, imagens e referências
+- [x] Sessão 4 — revisão editorial, ilustrações SVG autorais e conferência
+      de referências (`docs/04-revisao-imagens-referencias.md`)
 - [ ] Sessão 5 — testes e publicação
 - [ ] Sessões 6–8 — oficina, avaliação e relatório
 
 As quatro páginas internas estão navegáveis e com conteúdo: trilha de
 navegação, sumário por âncoras, navegação entre guias e “Fontes desta
-página”. As orientações seguem em **revisão editorial** — nada de dado de
-atividade ou referência não confirmada é exibido.
+página”. Na Sessão 4 o texto passou por revisão editorial, os 15 links
+externos foram testados (todos HTTP 200 em 12/11/2026) e as cinco páginas
+ganharam 21 ilustrações SVG originais — nada de dado de atividade ou
+referência não confirmada é exibido.
 
 ## Direitos autorais e fontes
 
-- Ilustrações e ícones: originais, criados para este projeto.
+- Ilustrações e ícones: originais, criados para este projeto (21 novas na
+  Sessão 4 — inventário em `docs/04-revisao-imagens-referencias.md`).
 - Conteúdo técnico: redação própria com base em fontes públicas consultadas
-  em 10/11/2026 e 11/11/2026 (Embrapa, Epagri, MMA, Funasa, ONU Brasil,
-  Ipea) — lista completa em `docs/01-planejamento.md`,
-  `docs/03-paginas-informativas.md` e no rodapé do site.
+  em 11/11/2026 e revisadas em 12/11/2026 (Embrapa, Epagri, MMA, Funasa, ONU
+  Brasil, Ipea) — lista completa em `docs/01-planejamento.md`,
+  `docs/04-revisao-imagens-referencias.md` e no rodapé do site.

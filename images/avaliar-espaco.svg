@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Ilustração de uma varanda com vaso junto à janela, sol no céu e raios de sol pontilhados entrando pela janela">
+  <defs>
+    <clipPath id="avaliar-espaco__area">
+      <rect width="400" height="260" rx="24" />
+    </clipPath>
+    <symbol id="avaliar-espaco__folha" viewBox="0 0 24 24">
+      <path d="M12 3c5 0 9 4 9 9 0 5-4 9-9 9S3 17 3 12 7 3 12 3z" fill="currentColor" />
+      <path d="M12 5v14M12 12l5-4M12 15l-5-4" fill="none" stroke="#F5F7F2" stroke-width="1.4" stroke-linecap="round" opacity=".75" />
+    </symbol>
+  </defs>
+
+  <g clip-path="url(#avaliar-espaco__area)">
+    <rect width="400" height="260" fill="#EEF3EA" />
+
+    <!-- sol -->
+    <circle cx="330" cy="60" r="26" fill="#E8C66A" />
+    <g stroke="#E8C66A" stroke-width="5" stroke-linecap="round">
+      <path d="M330 18v-8M330 110v8M288 60h-8M380 60h8M300 30l-6-6M360 90l6 6M360 30l6-6M300 90l-6 6" />
+    </g>
+
+    <!-- parede e janela -->
+    <rect x="34" y="40" width="150" height="140" rx="8" fill="#DCE5D6" />
+    <rect x="54" y="60" width="110" height="100" rx="6" fill="#F5F7F2" />
+    <path d="M109 60v100M54 110h110" stroke="#5F8D68" stroke-width="5" />
+    <circle cx="82" cy="86" r="10" fill="#E8C66A" opacity=".8" />
+
+    <!-- arcos de sol entrando pela janela -->
+    <g fill="none" stroke="#E8C66A" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path d="M170 96c40 6 76 24 106 52" stroke-dasharray="10 10" />
+      <path d="M170 128c34 8 64 24 88 46" stroke-dasharray="10 10" />
+    </g>
+
+    <!-- chão -->
+    <rect x="0" y="180" width="400" height="80" fill="#F5F7F2" />
+    <rect x="0" y="180" width="400" height="8" fill="#DCE5D6" />
+
+    <!-- vaso com planta -->
+    <path d="M212 128h64v42a12 12 0 0 1-12 12h-40a12 12 0 0 1-12-12z" fill="#C97B5A" />
+    <rect x="206" y="120" width="76" height="14" rx="6" fill="#B96C4C" />
+    <path d="M244 120V96" stroke="#4A7554" stroke-width="4" stroke-linecap="round" />
+    <path d="M244 104c-14 2-22-6-22-16 12-4 22 4 22 16z" fill="#4A7554" />
+    <path d="M244 112c14 2 22-6 22-16-12-4-22 4-22 16z" fill="#5F8D68" />
+    <ellipse cx="244" cy="186" rx="44" ry="7" fill="#26332B" opacity=".08" />
+
+    <!-- régua de horas junto ao vaso -->
+    <rect x="286" y="120" width="76" height="18" rx="9" fill="#285943" />
+    <path d="M304 129h40" stroke="#F5F7F2" stroke-width="4" stroke-linecap="round" />
+    <path d="M286 148v30M362 148v30" stroke="#285943" stroke-width="5" stroke-linecap="round" />
+
+    <g opacity=".55">
+      <use href="#avaliar-espaco__folha" x="56" y="200" width="22" height="22" style="color:#5F8D68" />
+      <use href="#avaliar-espaco__folha" x="96" y="210" width="16" height="16" style="color:#C9A87A" />
+      <use href="#avaliar-espaco__folha" x="330" y="206" width="20" height="20" style="color:#4A7554" />
+    </g>
+  </g>
+</svg>

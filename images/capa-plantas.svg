@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" role="img"
+     aria-label="Ilustração de cinco vasos em fileira com etiquetas de plantio, cada um com uma planta diferente — cebolinha, salsinha, manjericão, hortelã e alface.">
+  <defs>
+    <clipPath id="capl-moldura"><rect width="440" height="330" rx="24"/></clipPath>
+    <g id="capl-folha">
+      <path d="M0 0 C 6 -10, 20 -14, 30 -8 C 24 4, 8 8, 0 0 Z"/>
+    </g>
+    <g id="capl-folha-red">
+      <path d="M0 0 C 4 -10, 15 -14, 24 -9 C 20 2, 6 7, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#capl-moldura)">
+    <!-- Fundo -->
+    <rect width="440" height="330" fill="#F2F6EF"/>
+    <circle cx="380" cy="70" r="70" fill="#E6EEE0"/>
+
+    <!-- Bancada / chão -->
+    <rect x="0" y="244" width="440" height="14" rx="7" fill="#DCCBAE"/>
+    <rect x="0" y="258" width="440" height="72" fill="#C9A87A"/>
+    <rect x="0" y="258" width="440" height="4" fill="#B8966A"/>
+
+    <!-- 1. Cebolinha -->
+    <g>
+      <ellipse cx="56" cy="242" rx="34" ry="5" fill="#26332B" opacity="0.08"/>
+      <path d="M56 206 C 54 190, 50 180, 44 172" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M56 206 C 56 188, 56 178, 56 168" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M56 206 C 58 190, 63 181, 70 174" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M56 206 C 50 194, 44 188, 38 185" fill="none" stroke="#5F8D68" stroke-width="3" stroke-linecap="round"/>
+      <use href="#capl-folha" transform="translate(44 172) rotate(-150) scale(0.8)" fill="#5F8D68"/>
+      <use href="#capl-folha" transform="translate(56 168) rotate(-90) scale(0.75)" fill="#4A7554"/>
+      <use href="#capl-folha" transform="translate(70 174) rotate(-30) scale(0.8)" fill="#5F8D68"/>
+      <path d="M34 210 L78 210 L72 242 L40 242 Z" fill="#C97B5A"/>
+      <rect x="30" y="200" width="52" height="12" rx="4" fill="#B96C4C"/>
+      <!-- etiqueta -->
+      <rect x="84" y="224" width="30" height="18" rx="4" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <path d="M99 242 v10" stroke="#B8966A" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- 2. Salsinha -->
+    <g>
+      <ellipse cx="128" cy="242" rx="32" ry="5" fill="#26332B" opacity="0.08"/>
+      <path d="M128 208 C 128 194, 128 186, 128 178" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M128 212 C 122 200, 116 194, 110 190" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <path d="M128 212 C 134 200, 141 195, 147 192" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <use href="#capl-folha-red" transform="translate(128 178) rotate(-90) scale(1.05)" fill="#4A7554"/>
+      <use href="#capl-folha-red" transform="translate(110 190) rotate(-150) scale(0.95)" fill="#5F8D68"/>
+      <use href="#capl-folha-red" transform="translate(147 192) rotate(-30) scale(0.95)" fill="#5F8D68"/>
+      <use href="#capl-folha-red" transform="translate(120 196) rotate(-130) scale(0.8)" fill="#4A7554"/>
+      <use href="#capl-folha-red" transform="translate(138 197) rotate(-50) scale(0.8)" fill="#4A7554"/>
+      <path d="M106 214 L150 214 L145 242 L111 242 Z" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <rect x="102" y="205" width="52" height="11" rx="4" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <rect x="156" y="226" width="30" height="18" rx="4" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <path d="M171 244 v8" stroke="#B8966A" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- 3. Manjericão -->
+    <g>
+      <ellipse cx="212" cy="242" rx="34" ry="5" fill="#26332B" opacity="0.08"/>
+      <path d="M212 204 C 212 188, 205 178, 196 171" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M212 204 C 212 186, 220 176, 229 170" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M212 204 C 212 184, 212 174, 212 164" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <use href="#capl-folha" transform="translate(196 171) rotate(-150) scale(1.05)" fill="#5F8D68"/>
+      <use href="#capl-folha" transform="translate(229 170) rotate(-30) scale(1.05)" fill="#5F8D68"/>
+      <use href="#capl-folha" transform="translate(212 164) rotate(-90) scale(1)" fill="#4A7554"/>
+      <use href="#capl-folha" transform="translate(202 188) rotate(-140) scale(0.75)" fill="#5F8D68"/>
+      <use href="#capl-folha" transform="translate(224 187) rotate(-40) scale(0.75)" fill="#5F8D68"/>
+      <path d="M188 208 L236 208 L230 242 L194 242 Z" fill="#C97B5A"/>
+      <rect x="184" y="198" width="56" height="12" rx="4" fill="#B96C4C"/>
+      <rect x="248" y="226" width="30" height="18" rx="4" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <path d="M263 244 v8" stroke="#B8966A" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- 4. Hortelã -->
+    <g>
+      <ellipse cx="296" cy="242" rx="36" ry="5" fill="#26332B" opacity="0.08"/>
+      <path d="M296 208 C 290 196, 284 190, 277 186" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M296 208 C 302 196, 310 191, 317 188" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M296 208 C 296 194, 296 186, 296 178" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <use href="#capl-folha" transform="translate(277 186) rotate(-150) scale(1)" fill="#5F8D68"/>
+      <use href="#capl-folha" transform="translate(317 188) rotate(-30) scale(1)" fill="#4A7554"/>
+      <use href="#capl-folha" transform="translate(296 178) rotate(-90) scale(0.95)" fill="#5F8D68"/>
+      <use href="#capl-folha" transform="translate(285 198) rotate(-135) scale(0.7)" fill="#4A7554"/>
+      <use href="#capl-folha" transform="translate(309 199) rotate(-45) scale(0.7)" fill="#5F8D68"/>
+      <path d="M268 212 L324 212 L317 242 L275 242 Z" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <rect x="264" y="203" width="64" height="11" rx="4" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <rect x="332" y="226" width="30" height="18" rx="4" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <path d="M347 244 v8" stroke="#B8966A" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- 5. Alface -->
+    <g>
+      <ellipse cx="378" cy="242" rx="36" ry="5" fill="#26332B" opacity="0.08"/>
+      <path d="M378 216 C 366 212, 358 204, 356 194" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M378 216 C 390 212, 398 204, 400 194" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M378 216 C 378 204, 378 196, 378 188" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="378" cy="200" rx="26" ry="20" fill="#5F8D68"/>
+      <ellipse cx="378" cy="202" rx="16" ry="12" fill="#7FA887"/>
+      <use href="#capl-folha" transform="translate(352 194) rotate(-160) scale(0.9)" fill="#4A7554"/>
+      <use href="#capl-folha" transform="translate(404 194) rotate(-20) scale(0.9)" fill="#4A7554"/>
+      <use href="#capl-folha" transform="translate(378 186) rotate(-90) scale(0.85)" fill="#5F8D68"/>
+      <path d="M350 214 L406 214 L399 242 L357 242 Z" fill="#C97B5A"/>
+      <rect x="346" y="205" width="64" height="11" rx="4" fill="#B96C4C"/>
+    </g>
+  </g>
+</svg>

@@ -144,7 +144,9 @@ Data de acesso: **10/11/2026**. Conferir novamente antes da publicação final.
    https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1022380/1/Compostagemcaseiradelixoorganicodomestico.pdf
 7. **Epagri (SC)** — **Como fazer uma composteira doméstica: passo a passo**
    (2025).
-   https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/
+   https://blog.epagri.sc.gov.br/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/
+   *(link corrigido em 12/11/2026: a URL original em
+   www.epagri.sc.gov.br/index.php/... retornava 404; ver `docs/04`)*
 8. **Funasa** — **Compostagem familiar** (cartilha).
    http://www.funasa.gov.br/documents/20182/39040/Compostagem+Familiar.pdf
 9. **Nações Unidas no Brasil** — **ODS 12: Consumo e produção responsáveis**.

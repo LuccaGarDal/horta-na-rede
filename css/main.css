@@ -1279,6 +1279,76 @@ html.js .filtros {
   color: var(--texto);
 }
 
+/* ---------- 12e. Imagens e ilustrações (Sessão 4) ---------- */
+
+/* Ilustração em destaque — usado dentro de cards e seções */
+.card__ilustracao,
+.planta__ilustracao {
+  display: block;
+  max-width: none;
+  width: calc(100% + (var(--esp-6) + 1px) * 2);
+  margin: calc((var(--esp-6) + 1px) * -1) calc((var(--esp-6) + 1px) * -1)
+    var(--esp-5);
+  border-bottom: 1px solid var(--borda);
+  border-radius: var(--raio) var(--raio) 0 0;
+  background: var(--verde-50);
+}
+
+/* Capa da página interna: texto + ilustração */
+.pagina-capa__interno {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--esp-6);
+  align-items: center;
+}
+
+.pagina-capa__imagem {
+  width: 100%;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio-grande);
+  background: #f2f6ef;
+  box-shadow: var(--sombra-2);
+}
+
+/* Cabeçalho de seção com ilustração ao lado do texto */
+.secao__cabecalho--ilustrado {
+  max-width: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--esp-5);
+  align-items: center;
+}
+
+.secao__ilustracao {
+  width: 100%;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: #f2f6ef;
+  box-shadow: var(--sombra-1);
+}
+
+/* Introdução da home: título + ilustração à esquerda, texto à direita */
+.introducao__lateral > * + * {
+  margin-top: var(--esp-5);
+}
+
+.introducao__imagem {
+  width: 100%;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: #f2f6ef;
+  box-shadow: var(--sombra-1);
+}
+
+/* Faixa escura: ilustração emoldurada à esquerda */
+.chamada__ilustracao {
+  width: 22rem;
+  max-width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra-3);
+}
+
 /* ---------- 13. Responsivo ---------- */
 @media (min-width: 56rem) {
   .hero__interno {
@@ -1297,7 +1367,17 @@ html.js .filtros {
   }
 
   .chamada__interno {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: var(--esp-7);
+  }
+
+  .pagina-capa__interno {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: var(--esp-7);
+  }
+
+  .secao__cabecalho--ilustrado {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     gap: var(--esp-7);
   }
 

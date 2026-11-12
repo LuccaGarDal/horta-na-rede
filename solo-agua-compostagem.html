@@ -65,9 +65,16 @@
           </ol>
         </nav>
         <p class="rotulo">Guia 3</p>
-        <h1 class="pagina-capa__titulo">Solo, água e compostagem</h1>
-        <p class="pagina-capa__resumo">Entenda a diferença entre terra e substrato, regue sem
-          desperdício e dê destino aos resíduos orgânicos da cozinha.</p>
+        <div class="pagina-capa__interno">
+          <div>
+            <h1 class="pagina-capa__titulo">Solo, água e compostagem</h1>
+            <p class="pagina-capa__resumo">Entenda a diferença entre terra e substrato, regue sem
+              desperdício e dê destino aos resíduos orgânicos da cozinha.</p>
+          </div>
+          <img class="pagina-capa__imagem" src="images/capa-solo-agua.svg" width="400" height="260"
+               alt="Ilustração de um pacote de terra vegetal, uma regadora e uma composteira
+                    doméstica lado a lado.">
+        </div>
       </div>
     </section>
 
@@ -75,11 +82,11 @@
     <section class="secao" aria-labelledby="titulo-conteudo">
       <div class="container">
         <div class="aviso">
-          <h2 class="aviso__titulo" id="titulo-conteudo">Conteúdo em revisão editorial</h2>
+          <h2 class="aviso__titulo" id="titulo-conteudo">Conteúdo revisado e fontes conferidas</h2>
           <p class="aviso__texto">Os três blocos desta página foram redigidos a partir das fontes
-            técnicas listadas ao final (consulta em 11/11/2026) e seguem em revisão antes da
-            publicação final. O método de compostagem escolhido define as regras — siga sempre as
-            orientações do sistema que você usar.</p>
+            técnicas listadas ao final (consulta em 11/11/2026) e conferidos uma a uma em
+            12/11/2026, com todos os links testados. O método de compostagem escolhido define as
+            regras — siga sempre as orientações do sistema que você usar.</p>
         </div>
 
         <nav class="indice" aria-labelledby="titulo-indice">
@@ -97,11 +104,17 @@
     <!-- ================= A. Solo e substrato ================= -->
     <section class="secao secao--continua" id="solo" aria-labelledby="titulo-solo">
       <div class="container">
-        <div class="secao__cabecalho">
-          <p class="rotulo">Bloco A</p>
-          <h2 class="secao__titulo" id="titulo-solo">Solo e substrato</h2>
-          <p class="secao__resumo">É o que sustenta a planta dentro do vaso. Uma boa mistura é
-            leve, arejada e drena o excesso de água.</p>
+        <div class="secao__cabecalho secao__cabecalho--ilustrado">
+          <div>
+            <p class="rotulo">Bloco A</p>
+            <h2 class="secao__titulo" id="titulo-solo">Solo e substrato</h2>
+            <p class="secao__resumo">É o que sustenta a planta dentro do vaso. Uma boa mistura é
+              leve, arejada e drena o excesso de água.</p>
+          </div>
+          <img class="secao__ilustracao" src="images/bloco-solo.svg" width="400" height="260"
+               loading="lazy"
+               alt="Ilustração de um corte transversal do solo mostrando camadas de terra, pedrinhas,
+                    raízes e um broto na superfície.">
         </div>
 
         <div class="grade grade--2">
@@ -144,12 +157,18 @@
     <!-- ================= B. Água ================= -->
     <section class="secao secao--verde" id="agua" aria-labelledby="titulo-agua">
       <div class="container">
-        <div class="secao__cabecalho">
-          <p class="rotulo">Bloco B</p>
-          <h2 class="secao__titulo" id="titulo-agua">Uso consciente da água</h2>
-          <p class="secao__resumo">Falta de água prejudica o transporte de nutrientes; excesso
-            causa apodrecimento de raízes. O ponto certo se descobre observando o substrato
-            (Embrapa).</p>
+        <div class="secao__cabecalho secao__cabecalho--ilustrado">
+          <div>
+            <p class="rotulo">Bloco B</p>
+            <h2 class="secao__titulo" id="titulo-agua">Uso consciente da água</h2>
+            <p class="secao__resumo">Falta de água prejudica o transporte de nutrientes; excesso
+              causa apodrecimento de raízes. O ponto certo se descobre observando o substrato
+              (Embrapa).</p>
+          </div>
+          <img class="secao__ilustracao" src="images/bloco-agua.svg" width="400" height="260"
+               loading="lazy"
+               alt="Ilustração de um regador regando um vaso com folhas secas sobre o substrato,
+                    com gotas de água caindo na terra.">
         </div>
 
         <div class="grade grade--3">
@@ -210,12 +229,18 @@
     <!-- ================= C. Compostagem ================= -->
     <section class="secao" id="compostagem" aria-labelledby="titulo-compostagem">
       <div class="container">
-        <div class="secao__cabecalho">
-          <p class="rotulo">Bloco C</p>
-          <h2 class="secao__titulo" id="titulo-compostagem">Compostagem e resíduos orgânicos</h2>
-          <p class="secao__resumo">Compostagem é transformar restos vegetais da cozinha em
-            adubo orgânico, por ação de micro-organismos. Em vez de virar lixo, a matéria retorna
-            à terra — e alimenta a própria horta.</p>
+        <div class="secao__cabecalho secao__cabecalho--ilustrado">
+          <div>
+            <p class="rotulo">Bloco C</p>
+            <h2 class="secao__titulo" id="titulo-compostagem">Compostagem e resíduos orgânicos</h2>
+            <p class="secao__resumo">Compostagem é transformar restos vegetais da cozinha em
+              adubo orgânico, por ação de micro-organismos. Em vez de virar lixo, a matéria retorna
+              à terra — e alimenta a própria horta.</p>
+          </div>
+          <img class="secao__ilustracao" src="images/bloco-compostagem.svg" width="400" height="260"
+               loading="lazy"
+               alt="Ilustração de uma composteira doméstica com camadas de matéria orgânica vistas
+                    por uma janela lateral e um balde recolhendo chorume embaixo.">
         </div>
 
         <!-- Pode / Evite -->
@@ -339,7 +364,8 @@
           <h2 class="fontes__titulo">Fontes desta página</h2>
           <ul class="fontes__lista">
             <li>Embrapa. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1022380/1/Compostagemcaseiradelixoorganicodomestico.pdf"><em>Compostagem caseira de lixo orgânico doméstico</em></a>. Acesso em 11/11/2026.</li>
-            <li>Epagri (SC). <a href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">Como fazer uma composteira doméstica: passo a passo</a> (2025). Acesso em 11/11/2026.</li>
+            <li>Epagri (SC). <a href="https://blog.epagri.sc.gov.br/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">Como fazer uma composteira doméstica: Epagri ensina o passo a passo</a> (2025). Acesso em 11/11/2026.</li>
+            <li>Embrapa. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1033373/1/CPAFAPFolderCOMPOSTEIRA.pdf"><em>Como montar uma composteira caseira</em></a> (folder). Acesso em 12/11/2026.</li>
             <li>Ministério das Cidades / MMA. <a href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/protegeer/biblioteca/CompostagemDomsticaComunitriaeInstitucionaldeResduosOrgnicosMMA.pdf"><em>Compostagem doméstica, comunitária e institucional de resíduos orgânicos</em></a>. Acesso em 11/11/2026.</li>
             <li>Embrapa Hortaliças. <a href="https://www.embrapa.br/web/hortalicas/hortalica-nao-e-so-salada/secoes/compostagem"><em>Compostagem</em></a> (seção do portal). Acesso em 11/11/2026.</li>
             <li>Embrapa Hortaliças. <a href="https://www.embrapa.br/busca-de-publicacoes/-/publicacao/750396/horta-em-pequenos-espacos"><em>Horta em pequenos espaços</em></a> (folder). Acesso em 11/11/2026.</li>
@@ -408,7 +434,7 @@
                 Embrapa — Compostagem caseira&nbsp;↗</a>
             </li>
             <li>
-              <a class="rodape__link" href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
+              <a class="rodape__link" href="https://blog.epagri.sc.gov.br/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
                 Epagri — Composteira doméstica&nbsp;↗</a>
             </li>
             <li>
@@ -425,7 +451,8 @@
               projeto.</span></li>
             <li><span class="rodape__link">Conteúdo educativo gratuito, sem coleta de dados
               pessoais.</span></li>
-            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026.</span></li>
+            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026 e revisadas
+              em 12/11/2026.</span></li>
           </ul>
         </div>
       </div>

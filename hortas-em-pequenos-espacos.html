@@ -65,9 +65,16 @@
           </ol>
         </nav>
         <p class="rotulo">Guia 1</p>
-        <h1 class="pagina-capa__titulo">Hortas em pequenos espaços</h1>
-        <p class="pagina-capa__resumo">Veja como avaliar luz, ventilação e espaço, quais formatos
-          de cultivo existem e por onde começar — do recipiente à primeira rega.</p>
+        <div class="pagina-capa__interno">
+          <div>
+            <h1 class="pagina-capa__titulo">Hortas em pequenos espaços</h1>
+            <p class="pagina-capa__resumo">Veja como avaliar luz, ventilação e espaço, quais formatos
+              de cultivo existem e por onde começar — do recipiente à primeira rega.</p>
+          </div>
+          <img class="pagina-capa__imagem" src="images/capa-espacos.svg" width="440" height="330"
+               alt="Ilustração de uma horta vertical em bolsos de tecido na parede, com uma
+                    prateleira de vasos embaixo e luz de uma janela.">
+        </div>
       </div>
     </section>
 
@@ -75,11 +82,12 @@
     <section class="secao" aria-labelledby="titulo-conteudo">
       <div class="container">
         <div class="aviso">
-          <h2 class="aviso__titulo" id="titulo-conteudo">Conteúdo em revisão editorial</h2>
+          <h2 class="aviso__titulo" id="titulo-conteudo">Conteúdo revisado e fontes conferidas</h2>
           <p class="aviso__texto">As orientações desta página foram redigidas com base nas fontes
-            técnicas listadas ao final (consulta em 11/11/2026) e seguem em revisão antes da
-            publicação final. As necessidades das plantas variam com clima, estação, recipiente e
-            ambiente — observe a sua planta antes de seguir qualquer regra fixa.</p>
+            técnicas listadas ao final (consulta em 11/11/2026) e conferidas uma a uma em
+            12/11/2026, com todos os links testados. As necessidades das plantas variam com clima,
+            estação, recipiente e ambiente — observe a sua planta antes de seguir qualquer regra
+            fixa.</p>
         </div>
 
         <nav class="indice" aria-labelledby="titulo-indice">
@@ -99,11 +107,17 @@
     <!-- ================= 1. Avaliar o espaço ================= -->
     <section class="secao secao--continua" id="avaliar" aria-labelledby="titulo-avaliar">
       <div class="container">
-        <div class="secao__cabecalho">
-          <p class="rotulo">Primeiro passo</p>
-          <h2 class="secao__titulo" id="titulo-avaliar">Avalie o espaço antes de escolher a planta</h2>
-          <p class="secao__resumo">Antes de comprar vaso ou semente, observe o seu espaço por dois
-            ou três dias. Luz, ar e apoio são o que decide o que vai dar certo ali.</p>
+        <div class="secao__cabecalho secao__cabecalho--ilustrado">
+          <div>
+            <p class="rotulo">Primeiro passo</p>
+            <h2 class="secao__titulo" id="titulo-avaliar">Avalie o espaço antes de escolher a planta</h2>
+            <p class="secao__resumo">Antes de comprar vaso ou semente, observe o seu espaço por dois
+              ou três dias. Luz, ar e apoio são o que decide o que vai dar certo ali.</p>
+          </div>
+          <img class="secao__ilustracao" src="images/avaliar-espaco.svg" width="400" height="260"
+               loading="lazy"
+               alt="Ilustração de uma varanda com vaso junto à janela e raios de sol atravessando o
+                    vidro ao longo do dia.">
         </div>
 
         <div class="grade grade--3">
@@ -117,8 +131,8 @@
             </span>
             <h3 class="dica__titulo">Luz</h3>
             <p class="dica__texto">Escolha um lugar que receba sol em pelo menos um período do dia —
-              cerca de 4 a 5 horas — e que seja bem iluminado. É o que permite às plantas fazer a
-              fotossíntese e completar o ciclo (Embrapa).</p>
+              cerca de 5 horas, segundo a Embrapa — e que seja bem iluminado. É o que permite às
+              plantas fazer a fotossíntese e completar o ciclo.</p>
           </article>
 
           <article class="dica">
@@ -255,12 +269,18 @@
     <!-- ================= 3. Formatos de cultivo ================= -->
     <section class="secao" id="formatos" aria-labelledby="titulo-formatos">
       <div class="container">
-        <div class="secao__cabecalho">
-          <p class="rotulo">Recipientes e suportes</p>
-          <h2 class="secao__titulo" id="titulo-formatos">Formatos de cultivo</h2>
-          <p class="secao__resumo">O formato certo é o que cabe no seu espaço, é estável e permite
-            drenagem. Em hortas pequenas, o espaçamento pode ser de cerca de 70% do convencional
-            (Embrapa).</p>
+        <div class="secao__cabecalho secao__cabecalho--ilustrado">
+          <div>
+            <p class="rotulo">Recipientes e suportes</p>
+            <h2 class="secao__titulo" id="titulo-formatos">Formatos de cultivo</h2>
+            <p class="secao__resumo">O formato certo é o que cabe no seu espaço, é estável e permite
+              drenagem. Em hortas pequenas, o espaçamento pode ser de cerca de 70% do convencional
+              (Embrapa).</p>
+          </div>
+          <img class="secao__ilustracao" src="images/formatos-cultivo.svg" width="400" height="260"
+               loading="lazy"
+               alt="Ilustração dos três formatos de cultivo lado a lado: canteiro no chão, vasos de
+                    tamanhos diferentes e uma horta vertical em estrutura alta.">
         </div>
 
         <div class="grade grade--2">
@@ -532,7 +552,7 @@
                 Embrapa — Compostagem caseira&nbsp;↗</a>
             </li>
             <li>
-              <a class="rodape__link" href="https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
+              <a class="rodape__link" href="https://blog.epagri.sc.gov.br/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/">
                 Epagri — Composteira doméstica&nbsp;↗</a>
             </li>
             <li>
@@ -549,7 +569,8 @@
               projeto.</span></li>
             <li><span class="rodape__link">Conteúdo educativo gratuito, sem coleta de dados
               pessoais.</span></li>
-            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026.</span></li>
+            <li><span class="rodape__link">Fontes técnicas consultadas em 11/11/2026 e revisadas
+              em 12/11/2026.</span></li>
           </ul>
         </div>
       </div>

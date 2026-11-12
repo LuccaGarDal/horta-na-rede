@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img"
+     aria-label="Ilustração de uma composteira doméstica de baldes ao lado de folhas secas, cascas de legumes e um regador.">
+  <defs>
+    <clipPath id="prat-moldura"><rect width="320" height="200" rx="16"/></clipPath>
+    <g id="prat-folha">
+      <path d="M0 0 C 5 -8, 16 -11, 24 -6 C 19 3, 6 6, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#prat-moldura)">
+    <!-- Fundo -->
+    <rect width="320" height="200" fill="#EEF3EA"/>
+    <circle cx="94" cy="60" r="58" fill="#E6EEE0"/>
+
+    <!-- Chão -->
+    <rect x="0" y="164" width="320" height="36" fill="#E1E9DA"/>
+    <rect x="0" y="164" width="320" height="3" fill="#D6E0CE"/>
+
+    <!-- Composteira (dois baldes empilhados) -->
+    <g>
+      <ellipse cx="112" cy="166" rx="66" ry="7" fill="#26332B" opacity="0.08"/>
+
+      <!-- balde de baixo (chorume) -->
+      <path d="M62 118 L162 118 L154 164 L70 164 Z" fill="#4A7554"/>
+      <rect x="58" y="110" width="108" height="12" rx="5" fill="#3E6A4B"/>
+      <rect x="86" y="130" width="52" height="10" rx="5" fill="#EAF2E9" opacity="0.75"/>
+
+      <!-- balde de cima (resíduos) -->
+      <path d="M70 66 L154 66 L162 110 L62 110 Z" fill="#5F8D68"/>
+      <rect x="66" y="58" width="92" height="12" rx="5" fill="#4A7554"/>
+
+      <!-- resíduos e matéria seca -->
+      <ellipse cx="96" cy="60" rx="12" ry="7" fill="#C97B5A"/>
+      <ellipse cx="120" cy="58" rx="10" ry="6" fill="#E8C66A"/>
+      <ellipse cx="140" cy="61" rx="9" ry="5" fill="#B96C4C"/>
+      <use href="#prat-folha" transform="translate(78 58) rotate(-20) scale(0.7)" fill="#C9A87A"/>
+      <use href="#prat-folha" transform="translate(108 50) rotate(160) scale(0.6)" fill="#DCCBAE"/>
+
+      <!-- tampa entreaberta -->
+      <g transform="rotate(-14 112 54)">
+        <rect x="62" y="44" width="100" height="12" rx="6" fill="#285943"/>
+        <rect x="104" y="34" width="16" height="10" rx="5" fill="#285943"/>
+      </g>
+    </g>
+
+    <!-- Folhas secas e cascas -->
+    <g>
+      <ellipse cx="216" cy="158" rx="52" ry="7" fill="#26332B" opacity="0.08"/>
+      <use href="#prat-folha" transform="translate(196 150) rotate(-16) scale(1.1)" fill="#C9A87A"/>
+      <use href="#prat-folha" transform="translate(224 148) rotate(150) scale(1)" fill="#DCCBAE"/>
+      <use href="#prat-folha" transform="translate(210 138) rotate(178) scale(0.9)" fill="#B8966A"/>
+      <path d="M258 152 C 254 142, 262 134, 270 136 C 278 138, 278 150, 270 153 Z" fill="#C97B5A"/>
+      <path d="M178 156 C 174 148, 180 142, 186 143" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Regador -->
+    <g>
+      <ellipse cx="272" cy="164" rx="42" ry="6" fill="#26332B" opacity="0.08"/>
+      <path d="M286 118 L320 106 L324 116 L290 128 Z" fill="#5F8D68"/>
+      <ellipse cx="322" cy="111" rx="7" ry="9" transform="rotate(-24 322 111)" fill="#4A7554"/>
+      <rect x="240" y="112" width="62" height="46" rx="12" fill="#5F8D68"/>
+      <path d="M252 113 C 252 100, 292 100, 292 113" fill="none" stroke="#4A7554" stroke-width="7" stroke-linecap="round"/>
+      <rect x="262" y="106" width="28" height="8" rx="4" fill="#4A7554"/>
+      <rect x="250" y="124" width="6" height="24" rx="3" fill="#FFFFFF" opacity="0.2"/>
+    </g>
+  </g>
+</svg>

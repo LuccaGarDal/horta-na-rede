@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" role="img"
+     aria-label="Ilustração de uma horta vertical em bolsos de tecido na parede, com uma prateleira de vasos embaixo e luz de uma janela.">
+  <defs>
+    <clipPath id="cape-moldura"><rect width="440" height="330" rx="24"/></clipPath>
+    <g id="cape-folha">
+      <path d="M0 0 C 6 -10, 20 -14, 30 -8 C 24 4, 8 8, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#cape-moldura)">
+    <!-- Fundo -->
+    <rect width="440" height="330" fill="#F2F6EF"/>
+    <circle cx="368" cy="76" r="76" fill="#E6EEE0"/>
+    <circle cx="382" cy="64" r="26" fill="#E8C66A"/>
+
+    <!-- Parede -->
+    <rect x="0" y="0" width="440" height="272" fill="#F2F6EF"/>
+    <rect x="0" y="272" width="440" height="58" fill="#E1E9DA"/>
+    <rect x="0" y="272" width="440" height="4" fill="#D6E0CE"/>
+
+    <!-- Horta vertical (grade com bolsos) -->
+    <g>
+      <rect x="52" y="52" width="230" height="180" rx="10" fill="#EEF3EA" stroke="#DCE5D6" stroke-width="3"/>
+      <g stroke="#CFDCCE" stroke-width="2">
+        <path d="M52 112 H282"/>
+        <path d="M52 172 H282"/>
+        <path d="M128 52 V232"/>
+        <path d="M205 52 V232"/>
+      </g>
+      <!-- bolsos com plantas -->
+      <g>
+        <path d="M62 96 h56 a4 4 0 0 1 4 4 v12 h-64 v-12 a4 4 0 0 1 4 -4 z" fill="#5F8D68"/>
+        <path d="M138 96 h56 a4 4 0 0 1 4 4 v12 h-64 v-12 a4 4 0 0 1 4 -4 z" fill="#4A7554"/>
+        <path d="M215 96 h56 a4 4 0 0 1 4 4 v12 h-64 v-12 a4 4 0 0 1 4 -4 z" fill="#5F8D68"/>
+        <path d="M62 156 h56 a4 4 0 0 1 4 4 v12 h-64 v-12 a4 4 0 0 1 4 -4 z" fill="#4A7554"/>
+        <path d="M138 156 h56 a4 4 0 0 1 4 4 v12 h-64 v-12 a4 4 0 0 1 4 -4 z" fill="#5F8D68"/>
+        <path d="M215 156 h56 a4 4 0 0 1 4 4 v12 h-64 v-12 a4 4 0 0 1 4 -4 z" fill="#4A7554"/>
+      </g>
+      <!-- folhas saindo dos bolsos -->
+      <g>
+        <path d="M90 96 C 90 84, 86 76, 80 70" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M90 96 C 90 84, 96 77, 103 72" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <use href="#cape-folha" transform="translate(80 70) rotate(-150) scale(0.85)" fill="#5F8D68"/>
+        <use href="#cape-folha" transform="translate(103 72) rotate(-30) scale(0.85)" fill="#5F8D68"/>
+
+        <path d="M166 96 C 166 86, 166 80, 166 72" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <use href="#cape-folha" transform="translate(159 76) rotate(-150) scale(0.8)" fill="#4A7554"/>
+        <use href="#cape-folha" transform="translate(173 76) rotate(-30) scale(0.8)" fill="#4A7554"/>
+
+        <path d="M243 96 C 243 86, 247 79, 253 74" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <use href="#cape-folha" transform="translate(253 74) rotate(-30) scale(0.8)" fill="#5F8D68"/>
+        <use href="#cape-folha" transform="translate(236 77) rotate(-150) scale(0.75)" fill="#5F8D68"/>
+
+        <path d="M90 156 C 90 146, 86 139, 80 134" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <use href="#cape-folha" transform="translate(80 134) rotate(-150) scale(0.75)" fill="#5F8D68"/>
+        <use href="#cape-folha" transform="translate(98 138) rotate(-30) scale(0.7)" fill="#4A7554"/>
+
+        <path d="M166 156 C 166 144, 166 138, 166 130" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <use href="#cape-folha" transform="translate(159 134) rotate(-150) scale(0.8)" fill="#4A7554"/>
+        <use href="#cape-folha" transform="translate(173 134) rotate(-30) scale(0.8)" fill="#4A7554"/>
+
+        <path d="M243 156 C 243 146, 247 139, 253 134" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <use href="#cape-folha" transform="translate(253 134) rotate(-30) scale(0.75)" fill="#5F8D68"/>
+        <use href="#cape-folha" transform="translate(236 137) rotate(-150) scale(0.7)" fill="#4A7554"/>
+      </g>
+      <!-- barra de fixação -->
+      <rect x="52" y="44" width="230" height="12" rx="6" fill="#C9A87A"/>
+    </g>
+
+    <!-- Prateleira com vasos -->
+    <g>
+      <path d="M312 176 L312 190 L326 176 Z" fill="#B8966A"/>
+      <path d="M420 176 L420 190 L406 176 Z" fill="#B8966A"/>
+      <rect x="300" y="164" width="132" height="12" rx="6" fill="#C9A87A"/>
+
+      <ellipse cx="336" cy="164" rx="24" ry="4" fill="#26332B" opacity="0.08"/>
+      <path d="M336 140 C 336 128, 332 120, 326 114" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M336 140 C 336 126, 342 118, 349 113" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <use href="#cape-folha" transform="translate(326 114) rotate(-150) scale(0.9)" fill="#5F8D68"/>
+      <use href="#cape-folha" transform="translate(349 113) rotate(-30) scale(0.9)" fill="#5F8D68"/>
+      <use href="#cape-folha" transform="translate(336 120) rotate(-90) scale(0.8)" fill="#4A7554"/>
+      <path d="M314 142 L358 142 L352 164 L320 164 Z" fill="#C97B5A"/>
+      <rect x="310" y="133" width="52" height="11" rx="4" fill="#B96C4C"/>
+
+      <ellipse cx="396" cy="164" rx="22" ry="4" fill="#26332B" opacity="0.08"/>
+      <path d="M396 146 C 394 136, 390 130, 385 126" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M396 146 C 398 136, 403 131, 408 128" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <use href="#cape-folha" transform="translate(385 126) rotate(-150) scale(0.8)" fill="#4A7554"/>
+      <use href="#cape-folha" transform="translate(408 128) rotate(-30) scale(0.8)" fill="#4A7554"/>
+      <path d="M376 148 L416 148 L412 164 L380 164 Z" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <rect x="373" y="141" width="46" height="9" rx="4" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+    </g>
+
+    <!-- Vaso no chão -->
+    <g>
+      <ellipse cx="368" cy="300" rx="46" ry="6" fill="#26332B" opacity="0.08"/>
+      <path d="M368 268 C 368 252, 362 242, 354 236" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <path d="M368 268 C 368 250, 376 241, 385 236" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <use href="#cape-folha" transform="translate(354 236) rotate(-150) scale(1)" fill="#5F8D68"/>
+      <use href="#cape-folha" transform="translate(385 236) rotate(-30) scale(1)" fill="#5F8D68"/>
+      <use href="#cape-folha" transform="translate(368 240) rotate(-90) scale(0.9)" fill="#4A7554"/>
+      <path d="M334 272 L402 272 L394 306 L342 306 Z" fill="#C97B5A"/>
+      <rect x="328" y="260" width="80" height="14" rx="5" fill="#B96C4C"/>
+    </g>
+  </g>
+</svg>

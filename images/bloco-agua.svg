@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Ilustração de regador regando vaso com folhas secas e gotas de água no solo">
+  <defs>
+    <clipPath id="bloco-agua__area">
+      <rect width="400" height="260" rx="24" />
+    </clipPath>
+    <symbol id="bloco-agua__folha" viewBox="0 0 24 24">
+      <path d="M12 3c5 0 9 4 9 9 0 5-4 9-9 9S3 17 3 12 7 3 12 3z" fill="currentColor" />
+      <path d="M12 5v14M12 12l5-4M12 15l-5-4" fill="none" stroke="#F5F7F2" stroke-width="1.4" stroke-linecap="round" opacity=".75" />
+    </symbol>
+  </defs>
+
+  <g clip-path="url(#bloco-agua__area)">
+    <rect width="400" height="260" fill="#EEF3EA" />
+    <path d="M0 36h400v26H0z" fill="#DCE5D6" />
+
+    <!-- vaso -->
+    <path d="M150 132h130v76a14 14 0 0 1-14 14H164a14 14 0 0 1-14-14z" fill="#C97B5A" />
+    <rect x="142" y="120" width="146" height="22" rx="9" fill="#B96C4C" />
+    <path d="M170 168h90" stroke="#B96C4C" stroke-width="6" stroke-linecap="round" opacity=".5" />
+
+    <!-- solo no vaso com folhas secas -->
+    <path d="M156 142h118" stroke="#8C6F4E" stroke-width="10" stroke-linecap="round" />
+    <g fill="#C9A87A">
+      <ellipse cx="188" cy="140" rx="16" ry="7" transform="rotate(-18 188 140)" />
+      <ellipse cx="232" cy="138" rx="14" ry="6" transform="rotate(14 232 138)" />
+      <ellipse cx="258" cy="142" rx="12" ry="6" transform="rotate(-8 258 142)" />
+    </g>
+
+    <!-- planta -->
+    <path d="M215 120V88" stroke="#4A7554" stroke-width="5" stroke-linecap="round" />
+    <path d="M215 96c-14 2-22-6-22-16 12-4 22 4 22 16z" fill="#4A7554" />
+    <path d="M215 104c14 2 22-6 22-16-12-4-22 4-22 16z" fill="#5F8D68" />
+
+    <!-- regador -->
+    <path d="M58 66h74v58a14 14 0 0 1-14 14H72a14 14 0 0 1-14-14z" fill="#4A7554" />
+    <path d="M132 78l34-18 10 16-32 24z" fill="#4A7554" />
+    <path d="M166 60l20 12-10 16-20-12z" fill="#285943" />
+    <path d="M58 78c-18 0-28 12-28 26s10 24 28 24" fill="none" stroke="#4A7554" stroke-width="9" stroke-linecap="round" />
+    <rect x="76" y="50" width="38" height="16" rx="7" fill="#285943" />
+    <circle cx="96" cy="102" r="11" fill="#E8C66A" />
+
+    <!-- gotas -->
+    <g fill="#5F8D68">
+      <path d="M184 116c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" />
+      <path d="M206 132c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" opacity=".85" />
+      <path d="M242 120c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" />
+      <path d="M266 104c3 4 5 7 5 9a5 5 0 0 1-10 0c0-2 2-5 5-9z" opacity=".8" />
+    </g>
+
+    <!-- umidade indicada no solo -->
+    <path d="M162 212h106" stroke="#285943" stroke-width="5" stroke-linecap="round" opacity=".45" stroke-dasharray="14 10" />
+
+    <g opacity=".5">
+      <use href="#bloco-agua__folha" x="330" y="44" width="20" height="20" style="color:#5F8D68" />
+      <use href="#bloco-agua__folha" x="44" y="176" width="22" height="22" style="color:#C9A87A" />
+      <use href="#bloco-agua__folha" x="344" y="166" width="16" height="16" style="color:#C97B5A" />
+    </g>
+    <ellipse cx="215" cy="240" rx="130" ry="12" fill="#26332B" opacity=".08" />
+  </g>
+</svg>

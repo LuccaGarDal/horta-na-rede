@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ilustração de manjericão em vaso terracota com folhas arredondadas verdes">
+  <defs>
+    <clipPath id="planta-manjericao__area">
+      <rect width="640" height="360" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#planta-manjericao__area)">
+    <rect width="640" height="360" fill="#EEF3EA" />
+    <circle cx="546" cy="74" r="40" fill="#E8C66A" opacity=".55" />
+    <path d="M0 300h640v60H0z" fill="#DCE5D6" />
+    <ellipse cx="320" cy="300" rx="170" ry="18" fill="#26332B" opacity=".08" />
+
+    <!-- vaso -->
+    <path d="M240 214h160v66a20 20 0 0 1-20 20H260a20 20 0 0 1-20-20z" fill="#C97B5A" />
+    <rect x="230" y="200" width="180" height="26" rx="10" fill="#B96C4C" />
+    <path d="M262 250h116" stroke="#B96C4C" stroke-width="6" stroke-linecap="round" opacity=".55" />
+
+    <!-- caules e folhas -->
+    <g stroke="#285943" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M320 202V150" />
+      <path d="M320 174c-40-6-64-30-70-64" />
+      <path d="M320 174c40-6 64-30 70-64" />
+      <path d="M320 150c-26-14-40-38-40-66" />
+      <path d="M320 150c26-14 40-38 40-66" />
+      <path d="M320 138c0-32 6-56 18-74" />
+    </g>
+    <g fill="#4A7554">
+      <ellipse cx="250" cy="110" rx="34" ry="24" transform="rotate(-24 250 110)" />
+      <ellipse cx="390" cy="110" rx="34" ry="24" transform="rotate(24 390 110)" />
+      <ellipse cx="280" cy="84" rx="30" ry="22" transform="rotate(-30 280 84)" />
+    </g>
+    <g fill="#5F8D68">
+      <ellipse cx="360" cy="84" rx="30" ry="22" transform="rotate(30 360 84)" />
+      <ellipse cx="338" cy="64" rx="26" ry="20" transform="rotate(28 338 64)" />
+      <ellipse cx="238" cy="150" rx="26" ry="18" transform="rotate(-16 238 150)" />
+      <ellipse cx="402" cy="150" rx="26" ry="18" transform="rotate(16 402 150)" />
+    </g>
+    <g stroke="#DCE5D6" stroke-width="3" fill="none" opacity=".8">
+      <path d="M250 110l-30-14M250 110l26-16M390 110l30-14M390 110l-26-16M280 84l-24-14M360 84l24-14" />
+    </g>
+  </g>
+</svg>

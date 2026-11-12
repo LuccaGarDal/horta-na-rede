@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"
+     aria-label="Ilustração de um vaso recém-plantado com uma muda, um regador e um caderno de anotações sobre uma mesa.">
+  <defs>
+    <clipPath id="ofic-moldura"><rect width="400" height="300" rx="20"/></clipPath>
+    <g id="ofic-folha">
+      <path d="M0 0 C 6 -10, 20 -14, 30 -8 C 24 4, 8 8, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#ofic-moldura)">
+    <!-- Fundo -->
+    <rect width="400" height="300" fill="#F2F6EF"/>
+    <circle cx="312" cy="86" r="92" fill="#E6EEE0"/>
+    <circle cx="72" cy="70" r="46" fill="#EDF2E9"/>
+
+    <!-- Mesa -->
+    <rect x="0" y="214" width="400" height="16" rx="8" fill="#DCCBAE"/>
+    <rect x="0" y="230" width="400" height="70" fill="#C9A87A"/>
+    <rect x="0" y="230" width="400" height="4" fill="#B8966A"/>
+
+    <!-- Vaso com muda -->
+    <g>
+      <ellipse cx="116" cy="212" rx="62" ry="7" fill="#26332B" opacity="0.08"/>
+      <path d="M116 168 C 116 148, 108 134, 96 126" fill="none" stroke="#4A7554" stroke-width="5" stroke-linecap="round"/>
+      <path d="M116 168 C 116 146, 126 134, 138 128" fill="none" stroke="#4A7554" stroke-width="5" stroke-linecap="round"/>
+      <path d="M116 168 C 116 146, 116 132, 116 118" fill="none" stroke="#4A7554" stroke-width="5" stroke-linecap="round"/>
+      <use href="#ofic-folha" transform="translate(96 126) rotate(-150) scale(1.15)" fill="#5F8D68"/>
+      <use href="#ofic-folha" transform="translate(138 128) rotate(-30) scale(1.15)" fill="#5F8D68"/>
+      <use href="#ofic-folha" transform="translate(116 118) rotate(-90) scale(1.1)" fill="#4A7554"/>
+      <use href="#ofic-folha" transform="translate(104 148) rotate(-145) scale(0.8)" fill="#5F8D68"/>
+      <use href="#ofic-folha" transform="translate(130 148) rotate(-35) scale(0.8)" fill="#5F8D68"/>
+      <path d="M76 176 L156 176 L147 212 L85 212 Z" fill="#C97B5A"/>
+      <rect x="70" y="163" width="92" height="15" rx="6" fill="#B96C4C"/>
+    </g>
+
+    <!-- Caderno e caneta -->
+    <g>
+      <rect x="204" y="166" width="96" height="48" rx="6" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <rect x="204" y="166" width="14" height="48" rx="6" fill="#E8C66A"/>
+      <rect x="228" y="180" width="58" height="5" rx="2.5" fill="#DCE5D6"/>
+      <rect x="228" y="192" width="44" height="5" rx="2.5" fill="#DCE5D6"/>
+      <rect x="228" y="204" width="52" height="5" rx="2.5" fill="#DCE5D6"/>
+      <g transform="rotate(12 300 200)">
+        <rect x="292" y="176" width="9" height="52" rx="4.5" fill="#285943"/>
+        <path d="M292 228 L301 228 L296.5 240 Z" fill="#C9A87A"/>
+        <rect x="292" y="176" width="9" height="10" rx="4" fill="#E8C66A"/>
+      </g>
+    </g>
+
+    <!-- Regador -->
+    <g>
+      <ellipse cx="330" cy="214" rx="54" ry="6" fill="#26332B" opacity="0.08"/>
+      <path d="M352 172 L392 156 L398 168 L358 184 Z" fill="#5F8D68"/>
+      <ellipse cx="396" cy="162" rx="8" ry="10" transform="rotate(-24 396 162)" fill="#4A7554"/>
+      <rect x="288" y="168" width="74" height="48" rx="14" fill="#5F8D68"/>
+      <path d="M302 170 C 302 152, 352 152, 352 170" fill="none" stroke="#4A7554" stroke-width="8" stroke-linecap="round"/>
+      <rect x="316" y="161" width="30" height="9" rx="4.5" fill="#4A7554"/>
+      <rect x="300" y="182" width="7" height="24" rx="3.5" fill="#FFFFFF" opacity="0.2"/>
+    </g>
+
+    <!-- Sementes -->
+    <ellipse cx="186" cy="206" rx="5" ry="3.5" transform="rotate(-18 186 206)" fill="#C9A87A"/>
+    <ellipse cx="198" cy="210" rx="5" ry="3.5" transform="rotate(14 198 210)" fill="#B8966A"/>
+  </g>
+</svg>

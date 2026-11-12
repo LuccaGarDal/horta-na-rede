@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Ilustração de mesa com materiais de oficina: bandeja, sementes, pacotes, etiquetas, palito, caderno e lápis">
+  <defs>
+    <clipPath id="materiais-oficina__area">
+      <rect width="400" height="260" rx="24" />
+    </clipPath>
+    <symbol id="materiais-oficina__folha" viewBox="0 0 24 24">
+      <path d="M12 3c5 0 9 4 9 9 0 5-4 9-9 9S3 17 3 12 7 3 12 3z" fill="currentColor" />
+      <path d="M12 5v14M12 12l5-4M12 15l-5-4" fill="none" stroke="#F5F7F2" stroke-width="1.4" stroke-linecap="round" opacity=".75" />
+    </symbol>
+  </defs>
+
+  <g clip-path="url(#materiais-oficina__area)">
+    <rect width="400" height="260" fill="#EEF3EA" />
+    <path d="M0 40h400v26H0z" fill="#DCE5D6" />
+
+    <!-- mesa -->
+    <rect x="24" y="176" width="352" height="14" rx="7" fill="#B8966A" />
+    <rect x="52" y="190" width="12" height="36" fill="#B8966A" />
+    <rect x="336" y="190" width="12" height="36" fill="#B8966A" />
+
+    <!-- bandeja de germinação -->
+    <path d="M40 138h120v30a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8z" fill="#5F8D68" />
+    <rect x="36" y="130" width="128" height="14" rx="6" fill="#4A7554" />
+    <path d="M58 162h96" stroke="#8C6F4E" stroke-width="5" stroke-linecap="round" />
+    <g fill="#C9A87A">
+      <ellipse cx="76" cy="154" rx="8" ry="5" />
+      <ellipse cx="106" cy="152" rx="8" ry="5" />
+      <ellipse cx="136" cy="154" rx="8" ry="5" />
+    </g>
+    <path d="M96 130v-16" stroke="#4A7554" stroke-width="4" stroke-linecap="round" />
+    <path d="M96 122c-9 1-15-4-15-12 8-2 15 3 15 12z" fill="#4A7554" />
+    <path d="M124 130v-14" stroke="#4A7554" stroke-width="4" stroke-linecap="round" />
+    <path d="M124 122c9 1 15-4 15-12-8-2-15 3-15 12z" fill="#5F8D68" />
+
+    <!-- pacotes de semente (apoiam na bancada) -->
+    <rect x="176" y="134" width="48" height="42" rx="6" fill="#E8C66A" />
+    <path d="M176 134l6-10h36l6 10z" fill="#C9A87A" />
+    <circle cx="200" cy="152" r="8" fill="#F5F7F2" />
+    <circle cx="200" cy="152" r="3.5" fill="#4A7554" />
+    <path d="M188 168h24" stroke="#B96C4C" stroke-width="3" stroke-linecap="round" />
+
+    <rect x="230" y="146" width="40" height="30" rx="6" fill="#C97B5A" />
+    <path d="M230 146l5-8h30l5 8z" fill="#B96C4C" />
+    <path d="M238 158h24M238 166h16" stroke="#F5F7F2" stroke-width="3" stroke-linecap="round" opacity=".85" />
+
+    <!-- caderno encostado na bancada -->
+    <rect x="300" y="118" width="58" height="58" rx="5" fill="#4A7554" />
+    <rect x="300" y="118" width="13" height="58" rx="5" fill="#285943" />
+    <rect x="352" y="124" width="6" height="46" rx="2" fill="#F5F7F2" />
+    <rect x="322" y="134" width="24" height="14" rx="3" fill="#F5F7F2" />
+    <path d="M326 141h16" stroke="#B96C4C" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- etiqueta de plantio -->
+    <rect x="268" y="142" width="40" height="22" rx="4" fill="#E8C66A" />
+    <path d="M276 153h24" stroke="#B96C4C" stroke-width="3" stroke-linecap="round" />
+    <rect x="285" y="164" width="6" height="12" fill="#B8966A" />
+
+    <!-- palito -->
+    <path d="M362 176l14-38" stroke="#C9A87A" stroke-width="6" stroke-linecap="round" />
+
+    <!-- lápis apoiado sobre a bancada -->
+    <rect x="200" y="168" width="10" height="8" rx="3" fill="#B96C4C" />
+    <rect x="208" y="168" width="58" height="8" rx="2" fill="#C97B5A" />
+    <path d="M266 168l14 4-14 4z" fill="#C9A87A" />
+    <path d="M275 170.5l5 1.5-5 1.5z" fill="#285943" />
+
+    <g opacity=".5">
+      <use href="#materiais-oficina__folha" x="346" y="44" width="22" height="22" style="color:#5F8D68" />
+      <use href="#materiais-oficina__folha" x="318" y="58" width="16" height="16" style="color:#C9A87A" />
+      <use href="#materiais-oficina__folha" x="182" y="52" width="18" height="18" style="color:#4A7554" />
+    </g>
+    <ellipse cx="200" cy="236" rx="150" ry="12" fill="#26332B" opacity=".08" />
+  </g>
+</svg>

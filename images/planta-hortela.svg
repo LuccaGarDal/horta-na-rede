@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ilustração de hortelã em vaso com caules ramificados e folhas serrilhadas">
+  <defs>
+    <clipPath id="planta-hortela__area">
+      <rect width="640" height="360" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#planta-hortela__area)">
+    <rect width="640" height="360" fill="#EEF3EA" />
+    <circle cx="548" cy="76" r="36" fill="#E8C66A" opacity=".5" />
+    <path d="M0 300h640v60H0z" fill="#DCE5D6" />
+    <ellipse cx="320" cy="300" rx="170" ry="18" fill="#26332B" opacity=".08" />
+
+    <!-- vaso -->
+    <path d="M246 222h148v58a20 20 0 0 1-20 20H266a20 20 0 0 1-20-20z" fill="#C97B5A" />
+    <rect x="236" y="208" width="168" height="26" rx="10" fill="#B96C4C" />
+    <path d="M268 258h104" stroke="#B96C4C" stroke-width="6" stroke-linecap="round" opacity=".55" />
+
+    <!-- caules ramificados -->
+    <g stroke="#4A7554" stroke-width="7" stroke-linecap="round" fill="none">
+      <path d="M320 210c-6-44-24-76-52-96" />
+      <path d="M320 210c4-46 20-80 48-102" />
+      <path d="M320 210c0-38 4-66 14-88" />
+      <path d="M286 150c-14-16-34-26-58-30" />
+      <path d="M356 148c14-16 34-24 58-26" />
+      <path d="M320 176c-18-8-38-10-58-6" />
+    </g>
+
+    <!-- folhas serrilhadas (aproximadas por losangos arredondados) -->
+    <g fill="#4A7554">
+      <ellipse cx="268" cy="114" rx="30" ry="18" transform="rotate(-32 268 114)" />
+      <ellipse cx="368" cy="108" rx="30" ry="18" transform="rotate(32 368 108)" />
+      <ellipse cx="238" cy="122" rx="26" ry="16" transform="rotate(-14 238 122)" />
+    </g>
+    <g fill="#5F8D68">
+      <ellipse cx="398" cy="124" rx="26" ry="16" transform="rotate(14 398 124)" />
+      <ellipse cx="338" cy="76" rx="26" ry="16" transform="rotate(36 338 76)" />
+      <ellipse cx="314" cy="86" rx="24" ry="15" transform="rotate(-34 314 86)" />
+      <ellipse cx="278" cy="168" rx="24" ry="15" transform="rotate(-10 278 168)" />
+      <ellipse cx="372" cy="164" rx="24" ry="15" transform="rotate(12 372 164)" />
+      <ellipse cx="212" cy="98" rx="22" ry="14" transform="rotate(-40 212 98)" />
+      <ellipse cx="434" cy="102" rx="22" ry="14" transform="rotate(40 434 102)" />
+    </g>
+    <g stroke="#DCE5D6" stroke-width="3" fill="none" opacity=".8">
+      <path d="M268 114l-24-14M368 108l24-14M338 76l16-16M314 86l-16-16M238 122l-18-8M398 124l18-8" />
+    </g>
+  </g>
+</svg>

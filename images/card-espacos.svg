@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img"
+     aria-label="Ilustração de uma varanda com janela ensolarada, uma prateleira com vasos de temperos e uma jardineira no parapeito.">
+  <defs>
+    <clipPath id="esp-moldura"><rect width="320" height="200" rx="16"/></clipPath>
+    <g id="esp-folha">
+      <path d="M0 0 C 5 -8, 16 -11, 24 -6 C 19 3, 6 6, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#esp-moldura)">
+    <!-- Fundo -->
+    <rect width="320" height="200" fill="#EEF3EA"/>
+    <circle cx="256" cy="52" r="64" fill="#E6EEE0"/>
+    <circle cx="268" cy="46" r="20" fill="#E8C66A"/>
+
+    <!-- Janela -->
+    <g>
+      <rect x="176" y="34" width="112" height="96" rx="8" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="4"/>
+      <rect x="186" y="44" width="92" height="76" rx="4" fill="#F1F7EE"/>
+      <rect x="228" y="44" width="6" height="76" fill="#FAF9F4"/>
+      <rect x="186" y="78" width="92" height="6" fill="#FAF9F4"/>
+    </g>
+
+    <!-- Prateleira com vasos (esquerda) -->
+    <g>
+      <path d="M40 92 L40 102 L52 92 Z" fill="#B8966A"/>
+      <path d="M124 92 L124 102 L112 92 Z" fill="#B8966A"/>
+      <rect x="24" y="82" width="116" height="10" rx="5" fill="#C9A87A"/>
+
+      <!-- vaso 1 -->
+      <ellipse cx="56" cy="82" rx="20" ry="4" fill="#26332B" opacity="0.08"/>
+      <path d="M56 62 C 56 52, 52 46, 47 41" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <path d="M56 62 C 56 51, 60 45, 65 41" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <path d="M56 62 C 56 50, 56 44, 56 38" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <use href="#esp-folha" transform="translate(47 41) rotate(-150) scale(0.8)" fill="#5F8D68"/>
+      <use href="#esp-folha" transform="translate(65 41) rotate(-30) scale(0.8)" fill="#5F8D68"/>
+      <use href="#esp-folha" transform="translate(56 38) rotate(-90) scale(0.75)" fill="#4A7554"/>
+      <path d="M38 64 L74 64 L69 82 L43 82 Z" fill="#C97B5A"/>
+      <rect x="34" y="56" width="44" height="9" rx="4" fill="#B96C4C"/>
+
+      <!-- vaso 2 -->
+      <ellipse cx="106" cy="82" rx="18" ry="4" fill="#26332B" opacity="0.08"/>
+      <path d="M106 66 C 104 56, 100 50, 95 46" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <path d="M106 66 C 108 56, 112 51, 117 47" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <use href="#esp-folha" transform="translate(95 46) rotate(-150) scale(0.75)" fill="#5F8D68"/>
+      <use href="#esp-folha" transform="translate(117 47) rotate(-30) scale(0.75)" fill="#5F8D68"/>
+      <use href="#esp-folha" transform="translate(106 54) rotate(-90) scale(0.6)" fill="#4A7554"/>
+      <path d="M90 68 L122 68 L118 82 L94 82 Z" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <rect x="87" y="61" width="38" height="8" rx="3" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+    </g>
+
+    <!-- Parapeito com jardineira -->
+    <g>
+      <rect x="164" y="140" width="140" height="12" rx="6" fill="#C9A87A"/>
+      <rect x="168" y="152" width="132" height="5" rx="2.5" fill="#DCCBAE"/>
+      <rect x="164" y="157" width="140" height="43" fill="#E1E9DA"/>
+
+      <!-- jardineira -->
+      <g>
+        <path d="M182 140 L286 140 L280 116 L188 116 Z" fill="#C97B5A"/>
+        <rect x="180" y="108" width="108" height="12" rx="5" fill="#B96C4C"/>
+        <path d="M204 108 C 204 96, 200 88, 195 82" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M234 108 C 234 94, 234 86, 234 78" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M264 108 C 264 96, 268 89, 273 84" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+        <use href="#esp-folha" transform="translate(195 82) rotate(-150) scale(0.9)" fill="#5F8D68"/>
+        <use href="#esp-folha" transform="translate(234 78) rotate(-90) scale(0.85)" fill="#4A7554"/>
+        <use href="#esp-folha" transform="translate(273 84) rotate(-30) scale(0.9)" fill="#5F8D68"/>
+        <use href="#esp-folha" transform="translate(214 96) rotate(-140) scale(0.7)" fill="#5F8D68"/>
+        <use href="#esp-folha" transform="translate(254 96) rotate(-40) scale(0.7)" fill="#5F8D68"/>
+      </g>
+    </g>
+
+    <!-- Chão -->
+    <rect x="0" y="188" width="320" height="12" fill="#E1E9DA"/>
+    <rect x="0" y="188" width="320" height="3" fill="#D6E0CE"/>
+  </g>
+</svg>

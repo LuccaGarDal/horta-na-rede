@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img"
+     aria-label="Ilustração de uma bancada de cozinha com três vasos de temperos — cebolinha, manjericão e salsinha —, um pacote de sementes e uma pá de jardinagem.">
+  <defs>
+    <clipPath id="intro-moldura"><rect width="480" height="320" rx="20"/></clipPath>
+    <g id="intro-folha">
+      <path d="M0 0 C 6 -10, 20 -14, 30 -8 C 24 4, 8 8, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#intro-moldura)">
+    <!-- Fundo e decoração -->
+    <rect width="480" height="320" fill="#F2F6EF"/>
+    <circle cx="378" cy="92" r="108" fill="#E6EEE0"/>
+    <circle cx="86" cy="74" r="54" fill="#EDF2E9"/>
+
+    <!-- Bancada -->
+    <rect x="0" y="238" width="480" height="14" rx="7" fill="#DCCBAE"/>
+    <rect x="0" y="252" width="480" height="68" fill="#C9A87A"/>
+    <rect x="0" y="252" width="480" height="4" fill="#B8966A"/>
+
+    <!-- Vaso de cebolinha (esquerda) -->
+    <g>
+      <ellipse cx="98" cy="236" rx="54" ry="6" fill="#26332B" opacity="0.08"/>
+      <path d="M98 192 C 94 168, 86 150, 72 138" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <path d="M98 192 C 98 166, 98 148, 98 130" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <path d="M98 192 C 102 168, 110 152, 124 142" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <path d="M98 192 C 90 172, 82 162, 70 156" fill="none" stroke="#5F8D68" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M98 192 C 106 174, 116 166, 130 162" fill="none" stroke="#5F8D68" stroke-width="3.5" stroke-linecap="round"/>
+      <use href="#intro-folha" transform="translate(72 138) rotate(-150)" fill="#5F8D68"/>
+      <use href="#intro-folha" transform="translate(98 130) rotate(-90)" fill="#4A7554"/>
+      <use href="#intro-folha" transform="translate(124 142) rotate(-30)" fill="#5F8D68"/>
+      <path d="M64 196 L132 196 L124 236 L72 236 Z" fill="#C97B5A"/>
+      <rect x="58" y="183" width="80" height="14" rx="5" fill="#B96C4C"/>
+    </g>
+
+    <!-- Pacote de sementes (atrás, ao centro) -->
+    <g>
+      <rect x="186" y="132" width="72" height="104" rx="7" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <rect x="198" y="146" width="48" height="34" rx="5" fill="#E8C66A"/>
+      <path d="M222 172 C 222 162, 216 156, 210 152" fill="none" stroke="#4A7554" stroke-width="3" stroke-linecap="round"/>
+      <use href="#intro-folha" transform="translate(210 152) rotate(-150) scale(0.55)" fill="#5F8D68"/>
+      <use href="#intro-folha" transform="translate(228 156) rotate(-30) scale(0.55)" fill="#5F8D68"/>
+      <rect x="198" y="192" width="48" height="5" rx="2.5" fill="#DCE5D6"/>
+      <rect x="198" y="204" width="36" height="5" rx="2.5" fill="#DCE5D6"/>
+      <rect x="198" y="216" width="42" height="5" rx="2.5" fill="#DCE5D6"/>
+    </g>
+
+    <!-- Vaso reaproveitado com manjericão (direita) -->
+    <g>
+      <ellipse cx="344" cy="236" rx="46" ry="6" fill="#26332B" opacity="0.08"/>
+      <path d="M344 186 C 344 168, 336 156, 326 148" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <path d="M344 186 C 344 166, 352 154, 362 146" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <path d="M344 186 C 344 164, 344 150, 344 138" fill="none" stroke="#4A7554" stroke-width="4" stroke-linecap="round"/>
+      <use href="#intro-folha" transform="translate(326 148) rotate(-150) scale(0.85)" fill="#5F8D68"/>
+      <use href="#intro-folha" transform="translate(362 146) rotate(-30) scale(0.85)" fill="#5F8D68"/>
+      <use href="#intro-folha" transform="translate(344 138) rotate(-90) scale(0.8)" fill="#4A7554"/>
+      <use href="#intro-folha" transform="translate(332 166) rotate(-140) scale(0.6)" fill="#5F8D68"/>
+      <use href="#intro-folha" transform="translate(356 164) rotate(-40) scale(0.6)" fill="#5F8D68"/>
+      <rect x="310" y="186" width="68" height="12" rx="4" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <path d="M314 198 L374 198 L368 236 L320 236 Z" fill="#EAF2E9" stroke="#CFDCCE" stroke-width="2"/>
+      <rect x="318" y="210" width="52" height="13" fill="#D8E5D7"/>
+    </g>
+
+    <!-- Pá de jardinagem na bancada -->
+    <g transform="rotate(-8 424 226)">
+      <rect x="404" y="196" width="14" height="52" rx="7" fill="#C9A87A"/>
+      <rect x="401" y="192" width="20" height="10" rx="5" fill="#B8966A"/>
+      <path d="M400 248 L422 248 L418 284 C 412 292, 406 292, 400 284 Z" fill="#B7C4B3"/>
+      <path d="M411 258 L411 276" stroke="#9FAE9E" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Sementes caídas -->
+    <ellipse cx="286" cy="228" rx="5" ry="3.5" transform="rotate(-20 286 228)" fill="#C9A87A"/>
+    <ellipse cx="300" cy="233" rx="5" ry="3.5" transform="rotate(15 300 233)" fill="#B8966A"/>
+  </g>
+</svg>

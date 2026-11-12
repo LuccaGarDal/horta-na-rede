@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Ilustração de camadas de solo em corte transversal com raízes e terra solta">
+  <defs>
+    <clipPath id="bloco-solo__area">
+      <rect width="400" height="260" rx="24" />
+    </clipPath>
+    <symbol id="bloco-solo__folha" viewBox="0 0 24 24">
+      <path d="M12 3c5 0 9 4 9 9 0 5-4 9-9 9S3 17 3 12 7 3 12 3z" fill="currentColor" />
+      <path d="M12 5v14M12 12l5-4M12 15l-5-4" fill="none" stroke="#F5F7F2" stroke-width="1.4" stroke-linecap="round" opacity=".75" />
+    </symbol>
+  </defs>
+
+  <g clip-path="url(#bloco-solo__area)">
+    <rect width="400" height="260" fill="#EEF3EA" />
+    <path d="M0 34h400v30H0z" fill="#DCE5D6" />
+
+    <!-- corte do solo -->
+    <path d="M50 76h300a10 10 0 0 1 10 10v134a10 10 0 0 1-10 10H50a10 10 0 0 1-10-10V86a10 10 0 0 1 10-10z" fill="#B8966A" />
+    <path d="M40 76h320v26H40z" fill="#C9A87A" />
+    <path d="M40 138h320v18H40z" fill="#C9A87A" opacity=".65" />
+
+    <!-- partículas e pedrinhas -->
+    <g fill="#8C6F4E">
+      <circle cx="84" cy="122" r="7" />
+      <circle cx="150" cy="180" r="6" />
+      <circle cx="238" cy="118" r="8" />
+      <circle cx="308" cy="176" r="7" />
+      <circle cx="196" cy="212" r="6" />
+      <circle cx="330" cy="124" r="5" />
+      <circle cx="112" cy="216" r="5" />
+    </g>
+    <g fill="#F5F7F2" opacity=".55">
+      <circle cx="118" cy="146" r="4" />
+      <circle cx="204" cy="152" r="4" />
+      <circle cx="272" cy="204" r="4" />
+      <circle cx="164" cy="106" r="3" />
+      <circle cx="300" cy="98" r="3" />
+    </g>
+
+    <!-- raízes descendo da superfície -->
+    <g stroke="#4A7554" stroke-width="4" fill="none" stroke-linecap="round">
+      <path d="M140 76c0 26-8 46-24 62" />
+      <path d="M140 100c8 14 8 30 2 44" />
+      <path d="M258 76c0 34 6 58 20 76" />
+      <path d="M258 106c-10 12-14 28-12 44" />
+    </g>
+
+    <!-- broto na superfície -->
+    <path d="M140 76V56" stroke="#285943" stroke-width="5" stroke-linecap="round" />
+    <path d="M140 62c-12 2-20-4-20-14 10-3 20 3 20 14z" fill="#4A7554" />
+    <path d="M258 76V50" stroke="#285943" stroke-width="5" stroke-linecap="round" />
+    <path d="M258 58c12 2 20-4 20-14-10-3-20 3-20 14z" fill="#5F8D68" />
+
+    <g opacity=".5">
+      <use href="#bloco-solo__folha" x="330" y="34" width="22" height="22" style="color:#5F8D68" />
+      <use href="#bloco-solo__folha" x="46" y="40" width="16" height="16" style="color:#C9A87A" />
+    </g>
+    <ellipse cx="200" cy="240" rx="150" ry="12" fill="#26332B" opacity=".08" />
+  </g>
+</svg>
