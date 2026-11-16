@@ -1,0 +1,13 @@
+{
+  "name": "horta-na-rede-testes",
+  "private": true,
+  "description": "Testes automatizados do site Horta na Rede (Sessão 5) — não fazem parte do site publicado",
+  "type": "module",
+  "scripts": {
+    "testar": "node verificar.js"
+  },
+  "dependencies": {
+    "axe-core": "^4.11.1",
+    "playwright": "^1.65.1"
+  }
+}

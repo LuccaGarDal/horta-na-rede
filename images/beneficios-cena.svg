@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img"
+     aria-label="Ilustração de uma prateleira com vasos de temperos, uma composteira doméstica, um regador e duas xícaras sobre uma mesa baixa, representando espaços aproveitados, reaproveitamento, uso de água e convivência.">
+  <defs>
+    <clipPath id="ben-moldura"><rect width="560" height="320" rx="20"/></clipPath>
+    <g id="ben-folha">
+      <path d="M0 0 C 6 -10, 20 -14, 30 -8 C 24 4, 8 8, 0 0 Z"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#ben-moldura)">
+    <!-- Fundo -->
+    <rect width="560" height="320" fill="#F2F6EF"/>
+    <circle cx="94" cy="60" r="86" fill="#E6EEE0"/>
+
+    <!-- Chão -->
+    <rect x="0" y="252" width="560" height="68" fill="#E1E9DA"/>
+    <rect x="0" y="252" width="560" height="4" fill="#D6E0CE"/>
+
+    <!-- Prateleira com vasos -->
+    <g>
+      <rect x="36" y="122" width="168" height="11" rx="5" fill="#C9A87A"/>
+      <path d="M52 133 L52 151 L70 133 Z" fill="#B8966A"/>
+      <path d="M176 133 L176 151 L158 133 Z" fill="#B8966A"/>
+
+      <!-- vaso 1 (cebolinha) -->
+      <path d="M70 122 C 70 100, 66 82, 62 58" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M78 122 C 78 98, 78 76, 78 50" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M86 122 C 88 100, 92 84, 98 62" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M66 88 L96 88 L92 122 L70 122 Z" fill="#C97B5A"/>
+      <rect x="62" y="80" width="38" height="10" rx="4" fill="#B96C4C"/>
+
+      <!-- vaso 2 (manjericão) -->
+      <path d="M138 122 C 138 100, 134 88, 128 76" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M138 122 C 138 98, 145 86, 153 78" fill="none" stroke="#4A7554" stroke-width="3.5" stroke-linecap="round"/>
+      <use href="#ben-folha" transform="translate(128 76) rotate(-150) scale(0.75)" fill="#5F8D68"/>
+      <use href="#ben-folha" transform="translate(153 78) rotate(-30) scale(0.75)" fill="#5F8D68"/>
+      <use href="#ben-folha" transform="translate(139 66) rotate(-90) scale(0.68)" fill="#4A7554"/>
+      <path d="M124 92 L154 92 L150 122 L128 122 Z" fill="#C97B5A"/>
+      <rect x="119" y="84" width="40" height="10" rx="4" fill="#B96C4C"/>
+    </g>
+
+    <!-- Composteira doméstica (dois baldes) -->
+    <g>
+      <ellipse cx="272" cy="252" rx="58" ry="7" fill="#26332B" opacity="0.08"/>
+      <path d="M230 200 L314 200 L308 252 L236 252 Z" fill="#4A7554"/>
+      <rect x="226" y="192" width="92" height="11" rx="5" fill="#3E6A4B"/>
+      <rect x="250" y="214" width="44" height="9" rx="4.5" fill="#EAF2E9" opacity="0.75"/>
+      <path d="M236 162 L308 162 L314 192 L230 192 Z" fill="#5F8D68"/>
+      <rect x="232" y="154" width="80" height="11" rx="5" fill="#4A7554"/>
+      <ellipse cx="256" cy="156" rx="10" ry="6" fill="#C97B5A"/>
+      <ellipse cx="278" cy="154" rx="9" ry="5" fill="#E8C66A"/>
+      <use href="#ben-folha" transform="translate(296 156) rotate(-16) scale(0.6)" fill="#C9A87A"/>
+      <g transform="rotate(-13 272 150)">
+        <rect x="230" y="145" width="84" height="11" rx="5.5" fill="#285943"/>
+        <rect x="264" y="136" width="15" height="9" rx="4.5" fill="#285943"/>
+      </g>
+    </g>
+
+    <!-- Regador -->
+    <g>
+      <ellipse cx="404" cy="252" rx="52" ry="7" fill="#26332B" opacity="0.08"/>
+      <path d="M428 206 L470 190 L476 203 L434 219 Z" fill="#5F8D68"/>
+      <ellipse cx="474" cy="196" rx="8" ry="10" transform="rotate(-24 474 196)" fill="#4A7554"/>
+      <rect x="356" y="202" width="82" height="50" rx="15" fill="#5F8D68"/>
+      <path d="M372 204 C 372 184, 422 184, 422 204" fill="none" stroke="#4A7554" stroke-width="8" stroke-linecap="round"/>
+      <rect x="390" y="194" width="34" height="10" rx="5" fill="#4A7554"/>
+      <rect x="368" y="216" width="7" height="26" rx="3.5" fill="#FFFFFF" opacity="0.2"/>
+    </g>
+
+    <!-- Mesa baixa com duas xícaras -->
+    <g>
+      <rect x="484" y="228" width="72" height="9" rx="4.5" fill="#C9A87A"/>
+      <path d="M494 237 L494 252 L504 252 L504 237 Z" fill="#B8966A"/>
+      <path d="M540 237 L540 252 L550 252 L550 237 Z" fill="#B8966A"/>
+
+      <!-- xícara 1 -->
+      <path d="M494 200 h30 v22 a6 6 0 0 1 -6 6 h-18 a6 6 0 0 1 -6 -6 z" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <path d="M524 206 c9 0 9 13 0 13" fill="none" stroke="#DCE5D6" stroke-width="3"/>
+      <path d="M500 194 c3 -4 -2 -7 1 -11" fill="none" stroke="#B7C4B3" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M510 194 c3 -4 -2 -7 1 -11" fill="none" stroke="#B7C4B3" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- xícara 2 -->
+      <path d="M528 208 h24 v14 a6 6 0 0 1 -6 6 h-12 a6 6 0 0 1 -6 -6 z" fill="#FAF9F4" stroke="#DCE5D6" stroke-width="2"/>
+      <path d="M552 212 c7 0 7 10 0 10" fill="none" stroke="#DCE5D6" stroke-width="3"/>
+    </g>
+
+    <!-- Sementes e folha sobre o chão -->
+    <ellipse cx="196" cy="276" rx="5" ry="3.5" transform="rotate(-18 196 276)" fill="#C9A87A"/>
+    <ellipse cx="214" cy="284" rx="5" ry="3.5" transform="rotate(14 214 284)" fill="#B8966A"/>
+    <use href="#ben-folha" transform="translate(330 286) rotate(-14) scale(0.9)" fill="#C9A87A"/>
+  </g>
+</svg>

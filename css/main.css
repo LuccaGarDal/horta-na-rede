@@ -323,6 +323,7 @@ button {
 
 /* ---------- 5. Hero (página inicial) ---------- */
 .hero {
+  position: relative;
   padding-block: clamp(3rem, 2rem + 4vw, 5.5rem) var(--secao);
   background:
     radial-gradient(38rem 24rem at 88% -6%, var(--verde-50) 0%, transparent 68%),
@@ -330,7 +331,20 @@ button {
   overflow: hidden;
 }
 
+/* Textura de folhas surgindo em direção à ilustração (Sessão 5) */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../images/padrao-folhas.svg") right center / 300px 300px repeat;
+  -webkit-mask-image: linear-gradient(to left, #000 0%, transparent 62%);
+  mask-image: linear-gradient(to left, #000 0%, transparent 62%);
+  pointer-events: none;
+}
+
 .hero__interno {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--esp-7);
@@ -345,6 +359,15 @@ button {
   letter-spacing: -0.02em;
 }
 
+/* Marca-texto amarelo sobre palavra-chave do título */
+.hero__destaque {
+  padding-inline: 0.06em;
+  background: linear-gradient(to top, var(--amarelo) 0%, var(--amarelo) 46%, transparent 46%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  border-radius: 0.1em;
+}
+
 .hero__texto {
   margin-top: var(--esp-5);
   max-width: 34ch;
@@ -357,6 +380,35 @@ button {
   flex-wrap: wrap;
   gap: var(--esp-3);
   margin-top: var(--esp-6);
+}
+
+/* Selos informativos abaixo das chamadas */
+.hero__selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-3);
+  margin-top: var(--esp-6);
+}
+
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio-pill);
+  font-size: var(--texto-peq);
+  font-weight: var(--peso-medio);
+  color: var(--texto);
+  box-shadow: var(--sombra-1);
+}
+
+.selo__icone {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex: none;
+  color: var(--verde-700);
 }
 
 .hero__visual {
@@ -374,10 +426,79 @@ button {
   border-radius: var(--raio-grande);
 }
 
+/* Círculo amarelo de destaque atrás da ilustração */
+.hero__visual::after {
+  content: "";
+  position: absolute;
+  left: -1.75rem;
+  bottom: -2.25rem;
+  width: 6.5rem;
+  height: 6.5rem;
+  border-radius: 50%;
+  background: var(--amarelo);
+  z-index: 0;
+}
+
 .hero__imagem {
   position: relative;
+  z-index: 1;
   border-radius: var(--raio-grande);
   box-shadow: var(--sombra-3);
+}
+
+/* ---------- 5b. Faixa de destaques (Sessão 5) ---------- */
+.faixa {
+  padding-block: clamp(2.5rem, 2rem + 2vw, 3.5rem);
+  background:
+    url("../images/padrao-folhas.svg") center / 260px 260px,
+    var(--amarelo-50);
+  border-block: 1px solid var(--amarelo-borda);
+}
+
+.faixa__lista {
+  display: grid;
+  gap: var(--esp-5);
+}
+
+.faixa__item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--esp-4);
+  align-items: start;
+}
+
+.faixa__icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: var(--verde-900);
+  border-radius: var(--raio-pill);
+  color: var(--amarelo);
+}
+
+.faixa__icone svg {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+.faixa__titulo {
+  font-size: 1.125rem;
+  color: var(--verde-900);
+}
+
+.faixa__texto {
+  margin-top: var(--esp-1);
+  font-size: 1rem;
+  color: var(--texto);
+}
+
+@media (min-width: 56rem) {
+  .faixa__lista {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--esp-6);
+  }
 }
 
 /* ---------- 6. Seções ---------- */
@@ -387,6 +508,14 @@ button {
 
 .secao--verde {
   background: var(--verde-50);
+}
+
+/* Textura de folhas em seções claras (Sessão 5) — depois de .secao--verde
+   para que a imagem venha por cima da cor de fundo */
+.secao--textura {
+  background-image: url("../images/padrao-folhas.svg");
+  background-size: 260px 260px;
+  background-position: center top;
 }
 
 .secao__cabecalho {
@@ -634,11 +763,36 @@ button {
 }
 
 .ods {
-  padding: var(--esp-6);
+  overflow: hidden;
   background: var(--branco);
   border: 1px solid var(--borda);
   border-radius: var(--raio);
   box-shadow: var(--sombra-1);
+}
+
+/* Faixa de topo em verde escuro com selo amarelo (Sessão 5) */
+.ods__faixa {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--esp-3);
+  padding: var(--esp-4) var(--esp-6);
+  background: var(--verde-900);
+}
+
+.ods__faixa__texto {
+  font-size: var(--texto-peq);
+  font-weight: var(--peso-medio);
+  letter-spacing: 0.04em;
+  color: #D8E3D6;
+}
+
+.ods__corpo {
+  padding: var(--esp-5) var(--esp-6) var(--esp-6);
+}
+
+.ods__corpo > *:first-child {
+  margin-top: 0;
 }
 
 .ods__selo {
@@ -687,7 +841,9 @@ button {
 
 /* ---------- 10. Chamada (faixa escura) ---------- */
 .chamada {
-  background: var(--verde-900);
+  background:
+    url("../images/padrao-folhas-claro.svg") center / 260px 260px,
+    var(--verde-900);
   color: var(--creme);
 }
 
@@ -1349,6 +1505,82 @@ html.js .filtros {
   box-shadow: var(--sombra-3);
 }
 
+/* ---------- 12f. Banner ilustrado e destaques (Sessão 5) ---------- */
+
+/* Banner de conversão entre benefícios e projeto */
+.banner {
+  display: grid;
+  grid-template-columns: 1fr;
+  overflow: hidden;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio-grande);
+  box-shadow: var(--sombra-2);
+}
+
+.banner__visual {
+  display: grid;
+  place-items: center;
+  padding: var(--esp-5) var(--esp-5) 0;
+  background:
+    url("../images/padrao-folhas.svg") center / 240px 240px,
+    var(--verde-50);
+}
+
+.banner__ilustracao {
+  width: 100%;
+  max-width: 34rem;
+  border-radius: var(--raio);
+}
+
+.banner__conteudo {
+  padding: var(--esp-6) var(--esp-5) var(--esp-7);
+}
+
+.banner__titulo {
+  margin-top: var(--esp-3);
+  font-size: var(--texto-titulo);
+}
+
+.banner__texto {
+  margin-top: var(--esp-4);
+  max-width: 54ch;
+  color: var(--texto-sec);
+}
+
+.banner__etapas {
+  margin-top: var(--esp-5);
+}
+
+.banner .etiqueta {
+  background: var(--creme);
+}
+
+.banner__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--esp-4) var(--esp-5);
+  margin-top: var(--esp-6);
+}
+
+.banner__link {
+  font-weight: var(--peso-semi);
+  color: var(--verde-700);
+  text-decoration: none;
+}
+
+.banner__link:hover {
+  color: var(--verde-900);
+  text-decoration: underline;
+}
+
+/* Selos dos cards de benefício alternam verde e amarelo */
+.beneficios .dica:nth-child(even) .dica__icone {
+  background: var(--amarelo);
+  color: var(--verde-900);
+}
+
 /* ---------- 13. Responsivo ---------- */
 @media (min-width: 56rem) {
   .hero__interno {
@@ -1369,6 +1601,19 @@ html.js .filtros {
   .chamada__interno {
     grid-template-columns: auto minmax(0, 1fr) auto;
     gap: var(--esp-7);
+  }
+
+  .banner {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  }
+
+  .banner__visual {
+    padding: var(--esp-6);
+  }
+
+  .banner__conteudo {
+    padding: var(--esp-7);
+    align-self: center;
   }
 
   .pagina-capa__interno {

@@ -25,7 +25,12 @@ horta-na-rede/
 │   ├── 01-planejamento.md
 │   ├── 02-identidade-visual.md
 │   ├── 03-paginas-informativas.md
-│   └── 04-revisao-imagens-referencias.md
+│   ├── 04-revisao-imagens-referencias.md
+│   └── 05-testes-publicacao.md
+├── testes/                       # bateria de testes (não faz parte do site)
+│   ├── verificar.js              # Playwright + axe-core (WCAG A/AA)
+│   └── evidencias/               # screenshots e relatórios (gitignored)
+├── .github/workflows/pages.yml   # publicação automática no GitHub Pages
 └── README.md
 ```
 
@@ -50,6 +55,24 @@ Depois acesse <http://localhost:8080>.
 > As fontes Fraunces e Inter são carregadas do Google Fonts; sem internet o
 > site cai para Georgia/system-ui, mantendo o layout.
 
+## Como testar (Sessão 5)
+
+A bateria de testes usa Playwright com o Microsoft Edge do sistema (sem
+download de navegador) e axe-core para acessibilidade:
+
+```bash
+cd testes
+npm install        # uma única vez
+npm testar         # roda todos os blocos (~1–2 min)
+```
+
+O que é verificado: layout em 9 larguras (320–1920 px) nas 5 páginas,
+menu móvel e teclado (Esc, Tab, skip link), alvos de toque ≥ 24 px,
+funcionamento sem JavaScript, filtros, links internos/âncoras/externos,
+acessibilidade (axe WCAG A/AA), abertura via `file://` e peso da página.
+Evidências (screenshots e `relatorio.json`) ficam em `testes/evidencias/`
+— pastas de evidência não são versionadas.
+
 ## Como publicar (gratuito)
 
 O site é só arquivos estáticos — qualquer hospedagem funciona.
@@ -66,12 +89,15 @@ O site é só arquivos estáticos — qualquer hospedagem funciona.
 2. Em *Framework Preset*, escolha “Other”. Sem build command, sem output dir.
 3. Deploy.
 
-### GitHub Pages
+### GitHub Pages (automático)
 
 1. Suba o projeto para um repositório no GitHub.
-2. Em **Settings → Pages**, escolha *Deploy from a branch* → branch `main`,
-   pasta `/ (root)`.
-3. A URL sai em `https://<usuario>.github.io/<repositorio>/`.
+2. Em **Settings → Pages**, escolha *GitHub Actions* como fonte.
+3. A cada push na branch `main`, o workflow `.github/workflows/pages.yml`
+   publica o site automaticamente (não há build — apenas upload dos arquivos).
+4. A URL sai em `https://<usuario>.github.io/<repositorio>/`.
+
+Alternativa manual: *Deploy from a branch* → branch `main`, pasta `/ (root)`.
 
 Todos os caminhos do site são relativos, então funciona em subpasta sem
 ajustes.
@@ -84,6 +110,7 @@ git add .
 git commit -m "Sessões 1 e 2: planejamento, pesquisa e protótipo da home"
 git commit -am "Sessão 3: navegação e conteúdo das páginas informativas"
 git commit -am "Sessão 4: revisão editorial, ilustrações SVG e conferência de referências"
+git commit -am "Sessão 5: testes em celular e computador, aprimoramento da home e publicação"
 ```
 
 ## Estado atual
@@ -96,7 +123,8 @@ git commit -am "Sessão 4: revisão editorial, ilustrações SVG e conferência 
       referenciado (`docs/03-paginas-informativas.md`)
 - [x] Sessão 4 — revisão editorial, ilustrações SVG autorais e conferência
       de referências (`docs/04-revisao-imagens-referencias.md`)
-- [ ] Sessão 5 — testes e publicação
+- [x] Sessão 5 — testes em celular e computador, aprimoramento da home e
+      publicação (`docs/05-testes-publicacao.md`)
 - [ ] Sessões 6–8 — oficina, avaliação e relatório
 
 As quatro páginas internas estão navegáveis e com conteúdo: trilha de
@@ -106,10 +134,17 @@ externos foram testados (todos HTTP 200 em 12/11/2026) e as cinco páginas
 ganharam 21 ilustrações SVG originais — nada de dado de atividade ou
 referência não confirmada é exibido.
 
+Na Sessão 5 a página inicial ganhou faixa de destaques, banner do guia
+rápido, textura de fundo e marca-texto amarelo (4 SVGs novos), e o site
+passou por bateria de testes em 9 larguras de 320 a 1920 px com Playwright
+e axe-core — ver `docs/05-testes-publicacao.md`.
+
 ## Direitos autorais e fontes
 
 - Ilustrações e ícones: originais, criados para este projeto (21 novas na
-  Sessão 4 — inventário em `docs/04-revisao-imagens-referencias.md`).
+  Sessão 4 e 4 novas na Sessão 5 — padrões de folhas, cena de benefícios e
+  banner de plantio; inventário em `docs/04-revisao-imagens-referencias.md`
+  e `docs/05-testes-publicacao.md`).
 - Conteúdo técnico: redação própria com base em fontes públicas consultadas
   em 11/11/2026 e revisadas em 12/11/2026 (Embrapa, Epagri, MMA, Funasa, ONU
   Brasil, Ipea) — lista completa em `docs/01-planejamento.md`,

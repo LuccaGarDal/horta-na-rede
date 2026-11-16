@@ -1,0 +1,5 @@
+# Dependências de teste (Sessão 5) — o site em si não tem dependências
+node_modules/
+
+# Evidências geradas localmente (screenshots e relatório em JSON)
+testes/evidencias/

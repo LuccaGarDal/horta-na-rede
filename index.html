@@ -61,18 +61,105 @@
       <div class="container hero__interno">
         <div class="hero__conteudo">
           <p class="rotulo">Projeto de extensão · Educação ambiental</p>
-          <h1 class="hero__titulo" id="titulo-principal">Cultive possibilidades, mesmo em pequenos espaços.</h1>
+          <h1 class="hero__titulo" id="titulo-principal">Cultive <span
+                class="hero__destaque">possibilidades</span>, mesmo em pequenos espaços.</h1>
           <p class="hero__texto">Aprenda a começar sua horta em casa com orientações simples e
             práticas sustentáveis.</p>
           <div class="hero__acoes">
             <a class="btn btn--primario" href="hortas-em-pequenos-espacos.html">Começar minha horta</a>
             <a class="btn btn--secundario" href="#projeto">Conhecer o projeto</a>
           </div>
+          <ul class="hero__selos">
+            <li class="selo">
+              <svg class="selo__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" focusable="false">
+                <path d="M4 20c0-8 6-14 16-14 0 9-6 14-14 14H4z"/>
+                <path d="M4 20c4-5 8-8 13-9"/>
+              </svg>
+              Linguagem para iniciantes
+            </li>
+            <li class="selo">
+              <svg class="selo__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" focusable="false">
+                <path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/>
+                <path d="M4 19a2 2 0 0 1 2-2h13"/>
+              </svg>
+              Baseado em fontes técnicas
+            </li>
+            <li class="selo">
+              <svg class="selo__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" focusable="false">
+                <rect x="3" y="4" width="13" height="10" rx="1.5"/>
+                <path d="M9.5 14v3.5"/>
+                <path d="M7.5 17.5h4"/>
+                <rect x="17.5" y="9" width="4.5" height="9" rx="1.2"/>
+              </svg>
+              Funciona no celular
+            </li>
+          </ul>
         </div>
         <div class="hero__visual">
           <img class="hero__imagem" src="images/hero-horta.svg" width="640" height="560"
                alt="Ilustração de uma pequena horta doméstica: uma janela ensolarada, uma prateleira e um parapeito com vasos de temperos, uma planta pendente e um regador.">
         </div>
+      </div>
+    </section>
+
+    <!-- ================= Faixa de destaques ================= -->
+    <section class="faixa" aria-labelledby="titulo-faixa">
+      <div class="container">
+        <h2 class="visually-hidden" id="titulo-faixa">Destaques do Horta na Rede</h2>
+        <ul class="faixa__lista">
+          <li class="faixa__item">
+            <span class="faixa__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M12 21v-9"/>
+                <path d="M12 12C12 8.5 9.5 6 6 6c0 3.5 2.5 6 6 6z"/>
+                <path d="M12 12c0-3 2-5.5 5.5-5.5 0 3.4-2.5 5.5-5.5 5.5z"/>
+                <path d="M8 21h8"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="faixa__titulo">Do zero ao primeiro plantio</h3>
+              <p class="faixa__texto">Guias curtos com etapas simples, na ordem que você preferir.</p>
+            </div>
+          </li>
+
+          <li class="faixa__item">
+            <span class="faixa__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
+                <path d="M14 3v5h5"/>
+                <path d="M9 14.5l2 2 4-4.5"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="faixa__titulo">Conteúdo conferido nas fontes</h3>
+              <p class="faixa__texto">Orientações revisadas em materiais da Embrapa, da Epagri e de
+                órgãos públicos.</p>
+            </div>
+          </li>
+
+          <li class="faixa__item">
+            <span class="faixa__icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                   stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="7" y="2.5" width="10" height="19" rx="2.5"/>
+                <path d="M10.5 18.5h3"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="faixa__titulo">Leve no celular</h3>
+              <p class="faixa__texto">Sem cadastro, sem coleta de dados e rápido até em conexão
+                lenta.</p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -145,11 +232,19 @@
     </section>
 
     <!-- ================= Benefícios ================= -->
-    <section class="secao secao--verde" aria-labelledby="titulo-beneficios">
+    <section class="secao secao--verde secao--textura beneficios" aria-labelledby="titulo-beneficios">
       <div class="container">
-        <div class="secao__cabecalho">
-          <p class="rotulo">Práticas sustentáveis</p>
-          <h2 class="secao__titulo" id="titulo-beneficios">Por que ter uma horta em casa?</h2>
+        <div class="secao__cabecalho secao__cabecalho--ilustrado">
+          <div>
+            <p class="rotulo">Práticas sustentáveis</p>
+            <h2 class="secao__titulo" id="titulo-beneficios">Por que ter uma horta em casa?</h2>
+            <p class="secao__resumo">Cultivar em casa vai além do alimento fresco: cada prática
+              reaproveita o que você já tem e evita desperdício de água e de materiais.</p>
+          </div>
+          <img class="secao__ilustracao" src="images/beneficios-cena.svg" width="560" height="320"
+               loading="lazy"
+               alt="Ilustração de uma prateleira com vasos de temperos, uma composteira doméstica,
+                    um regador e duas xícaras sobre uma mesa baixa.">
         </div>
 
         <div class="grade grade--4">
@@ -212,6 +307,39 @@
       </div>
     </section>
 
+    <!-- ================= Banner: primeiro plantio ================= -->
+    <section class="secao" aria-labelledby="titulo-banner">
+      <div class="container banner">
+        <div class="banner__visual">
+          <img class="banner__ilustracao" src="images/banner-plantio.svg" width="560" height="400"
+               loading="lazy"
+               alt="Ilustração de um plantio doméstico: um saco de substrato aberto, um vaso de
+                    terracota com uma muda brotando, uma pá de jardinagem e um pacote de sementes
+                    sobre a mesa.">
+        </div>
+        <div class="banner__conteudo">
+          <p class="rotulo">Primeiro plantio</p>
+          <h2 class="banner__titulo" id="titulo-banner">Siga o guia rápido em cinco passos</h2>
+          <p class="banner__texto">Escolha o local, selecione um recipiente com furos, prepare o
+            substrato e faça o plantio. Depois é só regar observando a umidade do solo — tudo em
+            etapas curtas, com lista de materiais e checklist para a primeira horta.</p>
+          <ul class="etiquetas banner__etapas">
+            <li class="etiqueta">Local</li>
+            <li class="etiqueta">Recipiente</li>
+            <li class="etiqueta">Substrato</li>
+            <li class="etiqueta">Plantio</li>
+            <li class="etiqueta">Rega</li>
+          </ul>
+          <div class="banner__acoes">
+            <a class="btn btn--amarelo" href="hortas-em-pequenos-espacos.html#passos">Ver o guia
+              rápido</a>
+            <a class="banner__link" href="hortas-em-pequenos-espacos.html#checklist">Abrir o
+              checklist da primeira horta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= Projeto e ODS 12 ================= -->
     <section class="secao" id="projeto" aria-labelledby="titulo-projeto">
       <div class="container projeto__interno">
@@ -227,19 +355,24 @@
         </div>
 
         <aside class="ods" aria-labelledby="titulo-ods">
-          <span class="ods__selo">ODS 12</span>
-          <h3 class="ods__titulo" id="titulo-ods">Consumo e produção responsáveis</h3>
-          <blockquote class="ods__meta">
-            <p>Meta 12.8: até 2030, garantir que as pessoas, em todos os lugares, tenham
-              informação relevante e conscientização para o desenvolvimento sustentável e estilos
-              de vida em harmonia com a natureza.</p>
-            <cite class="ods__fonte">— Nações Unidas, Objetivos de Desenvolvimento Sustentável</cite>
-          </blockquote>
-          <p class="ods__texto">Este site contribui com essa meta ao disponibilizar, de forma
-            gratuita e acessível, informação sobre cultivo doméstico, reaproveitamento de
-            resíduos, compostagem e uso consciente da água.</p>
-          <a class="ods__link" href="https://brasil.un.org/pt-br/sdgs/12">Ver o ODS 12 no site
-            da ONU&nbsp;↗</a>
+          <div class="ods__faixa">
+            <span class="ods__selo">ODS 12</span>
+            <span class="ods__faixa__texto">Objetivos de Desenvolvimento Sustentável</span>
+          </div>
+          <div class="ods__corpo">
+            <h3 class="ods__titulo" id="titulo-ods">Consumo e produção responsáveis</h3>
+            <blockquote class="ods__meta">
+              <p>Meta 12.8: até 2030, garantir que as pessoas, em todos os lugares, tenham
+                informação relevante e conscientização para o desenvolvimento sustentável e estilos
+                de vida em harmonia com a natureza.</p>
+              <cite class="ods__fonte">— Nações Unidas, Objetivos de Desenvolvimento Sustentável</cite>
+            </blockquote>
+            <p class="ods__texto">Este site contribui com essa meta ao disponibilizar, de forma
+              gratuita e acessível, informação sobre cultivo doméstico, reaproveitamento de
+              resíduos, compostagem e uso consciente da água.</p>
+            <a class="ods__link" href="https://brasil.un.org/pt-br/sdgs/12">Ver o ODS 12 no site
+              da ONU&nbsp;↗</a>
+          </div>
         </aside>
       </div>
     </section>

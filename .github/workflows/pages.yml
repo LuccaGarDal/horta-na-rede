@@ -1,0 +1,43 @@
+# Publica o site estático no GitHub Pages a cada push na main.
+# Não há build: o repositório já contém o site pronto (HTML, CSS, JS e imagens).
+name: Publicar no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  # Permite publicar manualmente pela aba Actions
+  workflow_dispatch:
+
+# Permissão mínima necessária ao GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Evita execuções concorrentes: só a mais recente publica
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar o GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Enviar o site como artefato
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # Raiz do site: todas as páginas, css/, js/ e images/
+          path: .
+
+      - name: Publicar
+        id: deploy
+        uses: actions/deploy-pages@v4

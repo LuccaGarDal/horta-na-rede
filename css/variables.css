@@ -13,8 +13,10 @@
   --verde-50:  #EEF3EA;   /* fundo alternativo (verde muito claro) */
   --creme:     #FAF9F4;   /* fundo principal (branco quente) */
   --amarelo:   #E8C66A;   /* destaque pequeno — selos, detalhes, foco em fundo escuro */
+  --amarelo-50: #F8EFD8;  /* derivado — fundo de faixa em destaque (7.0:1 c/ verde-900) */
+  --amarelo-borda: #EAD9A8; /* derivado — borda da faixa amarela */
   --texto:     #26332B;   /* texto principal (grafite esverdeado) */
-  --texto-sec: #66736A;   /* texto secundário (4.7:1 sobre creme) */
+  --texto-sec: #5F6C64;   /* texto secundário (4.9:1 s/ verde-50 · 5.2:1 s/ creme — AA) */
   --borda:     #E2E8DF;   /* bordas e divisórias */
   --branco:    #FFFFFF;   /* cards */
   --verde-950: #1E4533;   /* derivado — hover do verde escuro */
