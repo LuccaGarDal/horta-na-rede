@@ -26,7 +26,8 @@ horta-na-rede/
 │   ├── 02-identidade-visual.md
 │   ├── 03-paginas-informativas.md
 │   ├── 04-revisao-imagens-referencias.md
-│   └── 05-testes-publicacao.md
+│   ├── 05-testes-publicacao.md
+│   └── 06-preparacao-oficina.md
 ├── testes/                       # bateria de testes (não faz parte do site)
 │   ├── verificar.js              # Playwright + axe-core (WCAG A/AA)
 │   └── evidencias/               # screenshots e relatórios (gitignored)
@@ -111,6 +112,7 @@ git commit -m "Sessões 1 e 2: planejamento, pesquisa e protótipo da home"
 git commit -am "Sessão 3: navegação e conteúdo das páginas informativas"
 git commit -am "Sessão 4: revisão editorial, ilustrações SVG e conferência de referências"
 git commit -am "Sessão 5: testes em celular e computador, aprimoramento da home e publicação"
+git commit -am "Sessão 6: preparação da oficina, materiais de apoio e remoção de avisos temporários"
 ```
 
 ## Estado atual
@@ -125,7 +127,9 @@ git commit -am "Sessão 5: testes em celular e computador, aprimoramento da home
       de referências (`docs/04-revisao-imagens-referencias.md`)
 - [x] Sessão 5 — testes em celular e computador, aprimoramento da home e
       publicação (`docs/05-testes-publicacao.md`)
-- [ ] Sessões 6–8 — oficina, avaliação e relatório
+- [x] Sessão 6 — preparação da oficina, remoção de avisos temporários e
+      materiais de apoio (`docs/06-preparacao-oficina.md`)
+- [ ] Sessões 7–8 — oficina, avaliação e relatório
 
 As quatro páginas internas estão navegáveis e com conteúdo: trilha de
 navegação, sumário por âncoras, navegação entre guias e “Fontes desta
@@ -138,6 +142,13 @@ Na Sessão 5 a página inicial ganhou faixa de destaques, banner do guia
 rápido, textura de fundo e marca-texto amarelo (4 SVGs novos), e o site
 passou por bateria de testes em 9 larguras de 320 a 1920 px com Playwright
 e axe-core — ver `docs/05-testes-publicacao.md`.
+
+Na Sessão 6 os avisos temporários (“atividade ainda não realizada”, “lista
+provisória”, “será preenchida depois”) foram removidos ou reescritos sem
+inventar dados, e a página da atividade prática ganhou a seção “Materiais de
+apoio” com 14 links externos (artigos, publicações, canais no YouTube e
+blogs) conferidos via HTTP 200 em 17/11/2026 — ver
+`docs/06-preparacao-oficina.md`.
 
 ## Direitos autorais e fontes
 
