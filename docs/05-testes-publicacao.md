@@ -25,7 +25,7 @@ fluxo de trabalho e critérios de aceite da §10).
 
 | Bloco | Classe | O que traz |
 | --- | --- | --- |
-| Faixa de destaques | `.faixa` | 3 itens (guia em etapas, fontes conferidas, leve no celular) em fundo `--amarelo-50` com ícones SVG inline |
+| Faixa de destaques | `.faixa` | 3 itens (guia em etapas, fontes públicas, leve no celular) em fundo `--amarelo-50` com ícones SVG inline |
 | Banner do guia rápido | `.banner` | Ilustração `banner-plantio.svg`, etiquetas (Recipientes, Substrato, Plante, Rega) e CTAs para `#passos` e `#checklist` |
 | Textura nas seções | `.secao--textura` | Padrão de folhas (`padrao-folhas.svg`) em marca-d'água nas seções verde e clara |
 | Destaque no hero | `.hero__destaque` | Marca-texto amarelo em “possibilidades” |

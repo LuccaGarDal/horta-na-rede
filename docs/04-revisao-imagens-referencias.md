@@ -33,6 +33,13 @@ e §15).
 Nenhum número, data, instituição, depoimento ou fonte foi inventado (§8, §10,
 §15): tudo que aparece na página está rastreável até a lista da seção 4.
 
+> **Nota de entrega:** na preparação para a entrega do sistema, as mensagens
+> temporárias de revisão foram removidas das cinco páginas — avisos de topo com
+> datação (“Conteúdo revisado e fontes conferidas”), frases com datas de conferência
+> e o crédito datado do rodapé. As listas de “Fontes desta página” foram mantidas,
+> com a data de acesso padrão de citação bibliográfica. O destaque do `index.html`
+> foi reescrito como “Baseado em fontes públicas”.
+
 ## 3. Correção de link quebrado (Epagri)
 
 - **Original:** `https://www.epagri.sc.gov.br/index.php/2025/01/21/como-fazer-uma-composteira-domestica-epagri-ensina-o-passo-a-passo/`
